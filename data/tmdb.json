@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-29T19:56:59.597323+00:00",
+  "updated": "2026-11-30T06:18:46.012064+00:00",
   "trending": [
     {
       "id": 171802,
       "title": "Blade Runner 2099",
-      "rating": 5.8,
-      "votes": 86,
+      "rating": 5.941,
+      "votes": 94,
       "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
       "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
@@ -14,22 +14,22 @@
     {
       "id": 84773,
       "title": "The Lord of the Rings: The Rings of Power",
-      "rating": 7.224,
-      "votes": 4167,
+      "rating": 7.2,
+      "votes": 4173,
       "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
       "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
       "release": "2022-09-01"
     },
     {
-      "id": 326247,
-      "title": "Fool Night",
+      "id": 293607,
+      "title": "100 Days of Deception",
       "rating": 9.0,
-      "votes": 11,
-      "overview": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-      "poster": "https://image.tmdb.org/t/p/w500/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "release": "2026-11-26"
+      "votes": 23,
+      "overview": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
+      "poster": "https://image.tmdb.org/t/p/w500/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+      "release": "2026-10-10"
     },
     {
       "id": 274660,
@@ -42,59 +42,39 @@
       "release": "2026-11-29"
     },
     {
-      "id": 259909,
-      "title": "Dexter: Resurrection",
-      "rating": 8.532,
-      "votes": 788,
-      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "release": "2025-07-13"
-    },
-    {
-      "id": 87007,
-      "title": "Martial Universe",
-      "rating": 8.143,
-      "votes": 14,
-      "overview": "Hailing from a banished family of the Great Lin Clan, when Lin Dong was very young, he watched, powerless, as his talented father was easily crushed and crippled by the overwhelming genius of the great Lin Clan, Lin Langtian.\n\nWith a despairing father, a heartbroken grandfather, and a suffering family, ever since that fateful day, Lin Dong has been driven by a deep purpose; to take revenge on the man who had taken everything and more from his family.\n\nArmed with nothing but willpower and determination, join Lin Dong as he unknowingly discovers a destiny greater than he could ever hope to imagine when he stumbles upon a mysterious stone talisman…",
-      "poster": "https://image.tmdb.org/t/p/w500/pl81yA352H1YEcJ36ZIkjFw5OH2.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/7VfbzpemQ2K2DbpaD177OVo6yFi.jpg",
-      "release": "2019-01-27"
-    },
-    {
-      "id": 293607,
-      "title": "100 Days of Deception",
-      "rating": 9.0,
-      "votes": 23,
-      "overview": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
-      "poster": "https://image.tmdb.org/t/p/w500/cqzAGn1534Para5QYeqr48l6YP2.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
-      "release": "2026-10-10"
-    },
-    {
-      "id": 291507,
-      "title": "The Body",
-      "rating": 8.003,
-      "votes": 170,
-      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "poster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "release": "2026-11-11"
-    },
-    {
       "id": 213375,
       "title": "VisionQuest",
-      "rating": 8.204,
-      "votes": 608,
+      "rating": 8.2,
+      "votes": 609,
       "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
       "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
       "release": "2026-10-13"
     },
     {
+      "id": 259909,
+      "title": "Dexter: Resurrection",
+      "rating": 8.531,
+      "votes": 790,
+      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "release": "2025-07-13"
+    },
+    {
+      "id": 326247,
+      "title": "Fool Night",
+      "rating": 8.7,
+      "votes": 13,
+      "overview": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+      "poster": "https://image.tmdb.org/t/p/w500/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "release": "2026-11-26"
+    },
+    {
       "id": 244447,
       "title": "The Hunting Wives",
-      "rating": 6.9,
+      "rating": 6.952,
       "votes": 125,
       "overview": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
       "poster": "https://image.tmdb.org/t/p/w500/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
@@ -102,24 +82,44 @@
       "release": "2025-07-21"
     },
     {
-      "id": 312580,
-      "title": "The Grim Lover",
-      "rating": 10.0,
-      "votes": 1,
-      "overview": "Framed for murder following his partner's untimely death, a man finds an unlikely ally in the Grim Reaper, who looks eerily familiar to the man he lost.",
-      "poster": "https://image.tmdb.org/t/p/w500/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/98L0xJ6UAj8E9TsE3Bb0FYIQk6F.jpg",
-      "release": "2026-11-28"
+      "id": 291507,
+      "title": "The Body",
+      "rating": 8.009,
+      "votes": 170,
+      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "poster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "release": "2026-11-11"
     },
     {
-      "id": 73223,
-      "title": "Black Clover",
-      "rating": 8.533,
-      "votes": 2340,
-      "overview": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
-      "poster": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
-      "release": "2017-10-03"
+      "id": 103540,
+      "title": "Percy Jackson and the Olympians",
+      "rating": 7.27,
+      "votes": 892,
+      "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+      "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+      "release": "2023-12-19"
+    },
+    {
+      "id": 203483,
+      "title": "River of No Return",
+      "rating": 8.4,
+      "votes": 8,
+      "overview": "In the Ming Dynasty, Crown Prince Zhu Zhanji races 2,200 miles from Nanjing to Beijing in 15 days to save himself and the empire.",
+      "poster": "https://image.tmdb.org/t/p/w500/7fo6B7Wm75WwIlCZP17ohjUjdLd.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
+      "release": "2026-11-20"
+    },
+    {
+      "id": 85077,
+      "title": "The Chosen",
+      "rating": 8.87,
+      "votes": 1095,
+      "overview": "The life of Christ through the eyes of those who encountered him.",
+      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "release": "2019-04-21"
     }
   ],
   "popular": [
@@ -137,7 +137,7 @@
       "id": 42009,
       "title": "Black Mirror",
       "rating": 8.293,
-      "votes": 6754,
+      "votes": 6755,
       "overview": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
       "poster": "https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
@@ -146,8 +146,8 @@
     {
       "id": 1438,
       "title": "The Wire",
-      "rating": 8.637,
-      "votes": 2932,
+      "rating": 8.638,
+      "votes": 2933,
       "overview": "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated.",
       "poster": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/aQTtua5pG490fMfeKgtYg5B853e.jpg",
@@ -156,8 +156,8 @@
     {
       "id": 81723,
       "title": "The Gilded Age",
-      "rating": 7.7,
-      "votes": 305,
+      "rating": 7.691,
+      "votes": 306,
       "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
       "poster": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/afUVsProh46h31w2EvL7qyHXrqj.jpg",
@@ -166,8 +166,8 @@
     {
       "id": 95480,
       "title": "Slow Horses",
-      "rating": 8.093,
-      "votes": 1168,
+      "rating": 8.092,
+      "votes": 1169,
       "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
       "poster": "https://image.tmdb.org/t/p/w500/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
@@ -177,21 +177,11 @@
       "id": 79744,
       "title": "The Rookie",
       "rating": 8.532,
-      "votes": 3641,
+      "votes": 3643,
       "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
       "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
       "release": "2018-10-16"
-    },
-    {
-      "id": 2691,
-      "title": "Two and a Half Men",
-      "rating": 7.435,
-      "votes": 3873,
-      "overview": "A hedonistic jingle writer's free-wheeling life comes to an abrupt halt when his brother and 10-year-old nephew move into his beach-front house.",
-      "poster": "https://image.tmdb.org/t/p/w500/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/coHpOy9OJyFiHWeH36cSHMpLUHC.jpg",
-      "release": "2003-09-22"
     },
     {
       "id": 4620,
@@ -206,8 +196,8 @@
     {
       "id": 247718,
       "title": "MobLand",
-      "rating": 8.684,
-      "votes": 1330,
+      "rating": 8.7,
+      "votes": 1332,
       "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
       "poster": "https://image.tmdb.org/t/p/w500/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
@@ -216,8 +206,8 @@
     {
       "id": 84773,
       "title": "The Lord of the Rings: The Rings of Power",
-      "rating": 7.223,
-      "votes": 4166,
+      "rating": 7.2,
+      "votes": 4173,
       "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
       "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
@@ -226,8 +216,8 @@
     {
       "id": 5920,
       "title": "The Mentalist",
-      "rating": 8.421,
-      "votes": 5056,
+      "rating": 8.42,
+      "votes": 5060,
       "overview": "Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation and expertise at \"reading\" people to solve serious crimes with the California Bureau of Investigation.",
       "poster": "https://image.tmdb.org/t/p/w500/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
@@ -242,6 +232,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vcFW09U4834DyFOeRZpsx9x1D3S.jpg",
       "release": "2005-03-26"
+    },
+    {
+      "id": 80240,
+      "title": "The Queen of Flow",
+      "rating": 8.0,
+      "votes": 1585,
+      "overview": "Seventeen years after being wrongly imprisoned, a talented songwriter seeks justice against the men who caused her downfall and killed her family.",
+      "poster": "https://image.tmdb.org/t/p/w500/fuVuDYrs8sxvEolnYr0wCSvtyTi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/uxKS3Wmi5xH3zRxZCo7retMpvPR.jpg",
+      "release": "2018-06-12"
     }
   ],
   "top_rated": [
@@ -249,7 +249,7 @@
       "id": 312359,
       "title": "Dragon Ball Super: Beerus",
       "rating": 9.6,
-      "votes": 436,
+      "votes": 437,
       "overview": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super.",
       "poster": "https://image.tmdb.org/t/p/w500/AojgldgsOlzZV8ahyOzaiAjJWvV.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
@@ -268,7 +268,7 @@
     {
       "id": 299167,
       "title": "Dutton Ranch",
-      "rating": 9.104,
+      "rating": 9.1,
       "votes": 675,
       "overview": "Rip Wheeler and Beth Dutton gamble everything on a new life in South Texas, but the promise of building a future far from the ghosts of Yellowstone quickly collides with brutal new realities and a rival ranch that will stop at nothing to protect its empire.",
       "poster": "https://image.tmdb.org/t/p/w500/xsiecCxd8lkcAluw0wWwbW5CwSv.jpg",
@@ -279,7 +279,7 @@
       "id": 1396,
       "title": "Breaking Bad",
       "rating": 8.96,
-      "votes": 19211,
+      "votes": 19215,
       "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
       "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
@@ -298,7 +298,7 @@
     {
       "id": 278573,
       "title": "Perfect Crown",
-      "rating": 8.931,
+      "rating": 8.9,
       "votes": 246,
       "overview": "In 21st-century Korea under a constitutional monarchy, a chaebol heiress with everything but status tries to take control of her future after crossing paths with a lonely prince with nothing but his title. Together, bound by a contract marriage, they begin a class-defying romance to rewrite destiny.",
       "poster": "https://image.tmdb.org/t/p/w500/ocXkHSslrSWMz2ZJGl5MjF6dQr3.jpg",
@@ -308,8 +308,8 @@
     {
       "id": 85077,
       "title": "The Chosen",
-      "rating": 8.9,
-      "votes": 1094,
+      "rating": 8.87,
+      "votes": 1095,
       "overview": "The life of Christ through the eyes of those who encountered him.",
       "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
@@ -348,7 +348,7 @@
     {
       "id": 209867,
       "title": "Frieren: Beyond Journey's End",
-      "rating": 8.831,
+      "rating": 8.834,
       "votes": 1043,
       "overview": "After the party of heroes defeated the Demon King, they restored peace to the land and returned to lives of solitude. Generations pass, and the elven mage Frieren comes face to face with humanity's mortality. She takes on a new apprentice and promises to fulfill old friends' dying wishes. Can an elven mind make peace with the nature of life and death? Frieren embarks on her quest to find out.",
       "poster": "https://image.tmdb.org/t/p/w500/dqZENchTd7lp5zht7BdlqM7RBhD.jpg",
@@ -370,8 +370,8 @@
     {
       "id": 81723,
       "title": "The Gilded Age",
-      "rating": 7.7,
-      "votes": 305,
+      "rating": 7.691,
+      "votes": 306,
       "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
       "poster": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/afUVsProh46h31w2EvL7qyHXrqj.jpg",
@@ -391,7 +391,7 @@
       "id": 456,
       "title": "The Simpsons",
       "rating": 8.03,
-      "votes": 11208,
+      "votes": 11210,
       "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
       "poster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
@@ -468,6 +468,16 @@
       "release": "2022-01-01"
     },
     {
+      "id": 30801,
+      "title": "2 Days and 1 Night",
+      "rating": 6.7,
+      "votes": 30,
+      "overview": "2 Days & 1 Night is a South Korean reality-variety show with the motto \"real wild road variety.\" Its main concept is to recommend various places of interest that viewers can visit in South Korea.",
+      "poster": "https://image.tmdb.org/t/p/w500/qezeCEkIKHQM5iwyVeYBuXmYA2h.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/32iRX9xqNH3ErJN6FowxdtgYmiY.jpg",
+      "release": "2007-08-05"
+    },
+    {
       "id": 65334,
       "title": "Miraculous: Tales of Ladybug & Cat Noir",
       "rating": 8.1,
@@ -476,16 +486,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/acrtAy8gmxcsEvrDP09MpMSCeDZ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
       "release": "2015-10-19"
-    },
-    {
-      "id": 2527,
-      "title": "Emmerdale",
-      "rating": 4.3,
-      "votes": 100,
-      "overview": "The lives of several families in the Yorkshire Dales revolve around a farm and the nearby village. With murders, affairs, lies, deceit, laughter and tears, it's all there in the village.",
-      "poster": "https://image.tmdb.org/t/p/w500/4elMyMe6W782VxXr5R1BmWDoqSg.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/kkyrixKwSU6fHCUOD9QJj6XKYmi.jpg",
-      "release": "1972-10-16"
     }
   ]
 }
