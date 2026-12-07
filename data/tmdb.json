@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-06T19:52:43.504336+00:00",
+  "updated": "2026-12-07T06:20:25.507493+00:00",
   "trending": [
     {
       "id": 258862,
       "title": "Sacred Jewel",
-      "rating": 7.3,
-      "votes": 3,
+      "rating": 8.0,
+      "votes": 4,
       "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
       "poster": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
@@ -22,44 +22,24 @@
       "release": "2026-12-05"
     },
     {
-      "id": 171802,
-      "title": "Blade Runner 2099",
-      "rating": 6.247,
-      "votes": 148,
-      "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-      "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "release": "2026-11-24"
-    },
-    {
       "id": 259909,
       "title": "Dexter: Resurrection",
-      "rating": 8.5,
-      "votes": 805,
+      "rating": 8.541,
+      "votes": 806,
       "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "release": "2025-07-13"
     },
     {
-      "id": 294607,
-      "title": "Trinity",
-      "rating": 5.8,
-      "votes": 52,
-      "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
-      "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
-      "release": "2026-12-01"
-    },
-    {
-      "id": 84773,
-      "title": "The Lord of the Rings: The Rings of Power",
-      "rating": 7.224,
-      "votes": 4200,
-      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "release": "2022-09-01"
+      "id": 171802,
+      "title": "Blade Runner 2099",
+      "rating": 6.219,
+      "votes": 155,
+      "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
+      "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "release": "2026-11-24"
     },
     {
       "id": 72748,
@@ -74,60 +54,80 @@
     {
       "id": 85077,
       "title": "The Chosen",
-      "rating": 8.876,
-      "votes": 1101,
+      "rating": 8.877,
+      "votes": 1104,
       "overview": "The life of Christ through the eyes of those who encountered him.",
       "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
       "release": "2019-04-21"
     },
     {
+      "id": 288672,
+      "title": "Pride and Prejudice",
+      "rating": 5.711,
+      "votes": 20,
+      "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+      "poster": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "release": "2026-12-03"
+    },
+    {
+      "id": 84773,
+      "title": "The Lord of the Rings: The Rings of Power",
+      "rating": 7.224,
+      "votes": 4201,
+      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "release": "2022-09-01"
+    },
+    {
+      "id": 294607,
+      "title": "Trinity",
+      "rating": 5.891,
+      "votes": 55,
+      "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+      "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "release": "2026-12-01"
+    },
+    {
+      "id": 213375,
+      "title": "VisionQuest",
+      "rating": 8.2,
+      "votes": 627,
+      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "poster": "https://image.tmdb.org/t/p/w500/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+      "release": "2026-10-13"
+    },
+    {
       "id": 291507,
       "title": "The Body",
       "rating": 8.1,
-      "votes": 202,
+      "votes": 204,
       "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
       "poster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "release": "2026-11-11"
     },
     {
-      "id": 231620,
-      "title": "Natural High",
-      "rating": 6.7,
-      "votes": 7,
-      "overview": "Come and join Shen Teng and his friends as they step away from the bustling crowded cities and reconnect with the beautiful wild nature.",
-      "poster": "https://image.tmdb.org/t/p/w500/oC2MuEWxnLVTyYw70XoK2HFf7nW.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
-      "release": "2023-08-13"
-    },
-    {
-      "id": 157061,
-      "title": "The Devil's Hour",
-      "rating": 7.2,
-      "votes": 353,
-      "overview": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
-      "poster": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
-      "release": "2022-10-28"
-    },
-    {
-      "id": 288672,
-      "title": "Pride and Prejudice",
-      "rating": 5.806,
-      "votes": 18,
-      "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
-      "poster": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-      "release": "2026-12-03"
+      "id": 326247,
+      "title": "Fool Night",
+      "rating": 8.385,
+      "votes": 39,
+      "overview": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+      "poster": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "release": "2026-11-26"
     }
   ],
   "popular": [
     {
       "id": 84773,
       "title": "The Lord of the Rings: The Rings of Power",
-      "rating": 7.223,
-      "votes": 4197,
+      "rating": 7.224,
+      "votes": 4201,
       "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
       "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
@@ -146,8 +146,8 @@
     {
       "id": 79744,
       "title": "The Rookie",
-      "rating": 8.531,
-      "votes": 3656,
+      "rating": 8.53,
+      "votes": 3658,
       "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
       "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
@@ -166,8 +166,8 @@
     {
       "id": 57243,
       "title": "Doctor Who",
-      "rating": 7.637,
-      "votes": 3534,
+      "rating": 7.636,
+      "votes": 3536,
       "overview": "The Doctor is a Time Lord: a 900 year old alien with 2 hearts, part of a gifted civilization who mastered time travel. The Doctor saves planets for a living—more of a hobby actually, and the Doctor's very, very good at it.",
       "poster": "https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vcFW09U4834DyFOeRZpsx9x1D3S.jpg",
@@ -177,7 +177,7 @@
       "id": 1396,
       "title": "Breaking Bad",
       "rating": 8.96,
-      "votes": 19259,
+      "votes": 19266,
       "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
       "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
@@ -187,7 +187,7 @@
       "id": 1416,
       "title": "Grey's Anatomy",
       "rating": 8.198,
-      "votes": 11159,
+      "votes": 11161,
       "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
       "poster": "https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
@@ -197,7 +197,7 @@
       "id": 95480,
       "title": "Slow Horses",
       "rating": 8.094,
-      "votes": 1176,
+      "votes": 1177,
       "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
       "poster": "https://image.tmdb.org/t/p/w500/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
@@ -206,8 +206,8 @@
     {
       "id": 1413,
       "title": "American Horror Story",
-      "rating": 8.074,
-      "votes": 6330,
+      "rating": 8.073,
+      "votes": 6333,
       "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
       "poster": "https://image.tmdb.org/t/p/w500/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
@@ -226,8 +226,8 @@
     {
       "id": 2316,
       "title": "The Office",
-      "rating": 8.581,
-      "votes": 5797,
+      "rating": 8.582,
+      "votes": 5798,
       "overview": "The everyday lives of office employees in the Scranton, Pennsylvania branch of the fictional Dunder Mifflin Paper Company.",
       "poster": "https://image.tmdb.org/t/p/w500/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
@@ -279,7 +279,7 @@
       "id": 1396,
       "title": "Breaking Bad",
       "rating": 8.96,
-      "votes": 19257,
+      "votes": 19263,
       "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
       "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
@@ -308,8 +308,8 @@
     {
       "id": 85077,
       "title": "The Chosen",
-      "rating": 8.875,
-      "votes": 1100,
+      "rating": 8.876,
+      "votes": 1103,
       "overview": "The life of Christ through the eyes of those who encountered him.",
       "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
@@ -328,7 +328,7 @@
     {
       "id": 209867,
       "title": "Frieren: Beyond Journey's End",
-      "rating": 8.836,
+      "rating": 8.8,
       "votes": 1050,
       "overview": "After the party of heroes defeated the Demon King, they restored peace to the land and returned to lives of solitude. Generations pass, and the elven mage Frieren comes face to face with humanity's mortality. She takes on a new apprentice and promises to fulfill old friends' dying wishes. Can an elven mind make peace with the nature of life and death? Frieren embarks on her quest to find out.",
       "poster": "https://image.tmdb.org/t/p/w500/dqZENchTd7lp5zht7BdlqM7RBhD.jpg",
@@ -338,8 +338,8 @@
     {
       "id": 273240,
       "title": "Off Campus",
-      "rating": 8.83,
-      "votes": 933,
+      "rating": 8.8,
+      "votes": 934,
       "overview": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
       "poster": "https://image.tmdb.org/t/p/w500/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/cdD0InWMH4e6AxceQs93fQRYsfO.jpg",
@@ -370,8 +370,8 @@
     {
       "id": 456,
       "title": "The Simpsons",
-      "rating": 8.031,
-      "votes": 11223,
+      "rating": 8.03,
+      "votes": 11227,
       "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
       "poster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
@@ -390,8 +390,8 @@
     {
       "id": 81723,
       "title": "The Gilded Age",
-      "rating": 7.73,
-      "votes": 313,
+      "rating": 7.732,
+      "votes": 315,
       "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
       "poster": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/afUVsProh46h31w2EvL7qyHXrqj.jpg",
@@ -428,6 +428,16 @@
       "release": "1990-01-07"
     },
     {
+      "id": 30801,
+      "title": "2 Days and 1 Night",
+      "rating": 6.7,
+      "votes": 30,
+      "overview": "2 Days & 1 Night is a South Korean reality-variety show with the motto \"real wild road variety.\" Its main concept is to recommend various places of interest that viewers can visit in South Korea.",
+      "poster": "https://image.tmdb.org/t/p/w500/qezeCEkIKHQM5iwyVeYBuXmYA2h.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/32iRX9xqNH3ErJN6FowxdtgYmiY.jpg",
+      "release": "2007-08-05"
+    },
+    {
       "id": 72896,
       "title": "My Little Old Boy",
       "rating": 7.3,
@@ -460,8 +470,8 @@
     {
       "id": 65334,
       "title": "Miraculous: Tales of Ladybug & Cat Noir",
-      "rating": 8.1,
-      "votes": 4730,
+      "rating": 8.071,
+      "votes": 4731,
       "overview": "Marinette and Adrien, two Parisian teenagers, are entrusted with powerful jewels in order to transform into superheroes Ladybug and Cat Noir. But neither hero knows the other's true identity — or that they're classmates!",
       "poster": "https://image.tmdb.org/t/p/w500/acrtAy8gmxcsEvrDP09MpMSCeDZ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
@@ -476,16 +486,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/pvOI0jUuBVigqNTXClGGhIK2dSk.jpg",
       "release": "2022-01-01"
-    },
-    {
-      "id": 64369,
-      "title": "TV Animal Farm",
-      "rating": 7.6,
-      "votes": 4,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/7FZZHXxlujrtq3EUkP78tm5aVkX.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/1eUNe8eP5GnEL6RLgPLSVOiVTvU.jpg",
-      "release": "2001-05-06"
     }
   ]
 }
