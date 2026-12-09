@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:07:44.515502+00:00",
+  "updated": "2026-12-09T09:46:04.197734+00:00",
   "trending": [
     {
       "id": 64840,
@@ -14,12 +14,22 @@
     {
       "id": 107113,
       "title": "Only Murders in the Building",
-      "rating": 8.4,
-      "votes": 2366,
+      "rating": 8.382,
+      "votes": 2369,
       "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
       "release": "2021-08-31"
+    },
+    {
+      "id": 250670,
+      "title": "Maxton Hall – The World Between Us",
+      "rating": 8.3,
+      "votes": 693,
+      "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+      "poster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+      "release": "2024-05-09"
     },
     {
       "id": 224377,
@@ -32,16 +42,6 @@
       "release": "2026-12-25"
     },
     {
-      "id": 72748,
-      "title": "Strike",
-      "rating": 7.3,
-      "votes": 292,
-      "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
-      "poster": "https://image.tmdb.org/t/p/w500/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
-      "release": "2017-08-27"
-    },
-    {
       "id": 258862,
       "title": "Sacred Jewel",
       "rating": 5.7,
@@ -52,74 +52,74 @@
       "release": "2026-12-05"
     },
     {
-      "id": 84773,
-      "title": "The Lord of the Rings: The Rings of Power",
-      "rating": 7.224,
-      "votes": 4210,
-      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "release": "2022-09-01"
+      "id": 72748,
+      "title": "Strike",
+      "rating": 7.264,
+      "votes": 294,
+      "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+      "poster": "https://image.tmdb.org/t/p/w500/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
+      "release": "2017-08-27"
     },
     {
       "id": 259909,
       "title": "Dexter: Resurrection",
-      "rating": 8.541,
-      "votes": 810,
+      "rating": 8.543,
+      "votes": 811,
       "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "release": "2025-07-13"
     },
     {
-      "id": 171802,
-      "title": "Blade Runner 2099",
-      "rating": 6.23,
-      "votes": 163,
-      "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-      "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "release": "2026-11-24"
+      "id": 84773,
+      "title": "The Lord of the Rings: The Rings of Power",
+      "rating": 7.223,
+      "votes": 4213,
+      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "release": "2022-09-01"
     },
     {
-      "id": 231620,
-      "title": "Natural High",
-      "rating": 6.7,
-      "votes": 7,
-      "overview": "Come and join Shen Teng and his friends as they step away from the bustling crowded cities and reconnect with the beautiful wild nature.",
-      "poster": "https://image.tmdb.org/t/p/w500/oC2MuEWxnLVTyYw70XoK2HFf7nW.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
-      "release": "2023-08-13"
-    },
-    {
-      "id": 85077,
-      "title": "The Chosen",
-      "rating": 8.875,
-      "votes": 1107,
-      "overview": "The life of Christ through the eyes of those who encountered him.",
-      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-      "release": "2019-04-21"
-    },
-    {
-      "id": 290856,
-      "title": "Marshals",
-      "rating": 7.975,
-      "votes": 453,
-      "overview": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
-      "poster": "https://image.tmdb.org/t/p/w500/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
-      "release": "2026-03-01"
+      "id": 283579,
+      "title": "Tuiskoms",
+      "rating": 6.0,
+      "votes": 14,
+      "overview": "After a series of misfortunes, Fleur — mourning a deep loss — takes her daughter and returns to her hometown in search of a renewed sense of purpose.",
+      "poster": "https://image.tmdb.org/t/p/w500/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/p7hlNqTj9clI0F9qzqnEFsvaSL.jpg",
+      "release": "2025-02-28"
     },
     {
       "id": 291507,
       "title": "The Body",
-      "rating": 8.078,
-      "votes": 211,
+      "rating": 8.082,
+      "votes": 213,
       "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
       "poster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "release": "2026-11-11"
+    },
+    {
+      "id": 30984,
+      "title": "Bleach",
+      "rating": 8.3,
+      "votes": 2357,
+      "overview": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
+      "poster": "https://image.tmdb.org/t/p/w500/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
+      "release": "2004-10-05"
+    },
+    {
+      "id": 85077,
+      "title": "The Chosen",
+      "rating": 8.876,
+      "votes": 1108,
+      "overview": "The life of Christ through the eyes of those who encountered him.",
+      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "release": "2019-04-21"
     }
   ],
   "popular": [
@@ -127,7 +127,7 @@
       "id": 2734,
       "title": "Law & Order: Special Victims Unit",
       "rating": 7.96,
-      "votes": 4439,
+      "votes": 4440,
       "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
       "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
@@ -136,18 +136,18 @@
     {
       "id": 456,
       "title": "The Simpsons",
-      "rating": 8.03,
-      "votes": 11231,
+      "rating": 8.0,
+      "votes": 11234,
       "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
       "poster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
       "release": "1989-12-17"
     },
     {
       "id": 66732,
       "title": "Stranger Things",
-      "rating": 8.537,
-      "votes": 22261,
+      "rating": 8.5,
+      "votes": 22266,
       "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
       "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
@@ -157,7 +157,7 @@
       "id": 1402,
       "title": "The Walking Dead",
       "rating": 8.076,
-      "votes": 18436,
+      "votes": 18442,
       "overview": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
       "poster": "https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
@@ -167,7 +167,7 @@
       "id": 1396,
       "title": "Breaking Bad",
       "rating": 8.96,
-      "votes": 19284,
+      "votes": 19293,
       "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
       "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
@@ -176,8 +176,8 @@
     {
       "id": 688,
       "title": "The West Wing",
-      "rating": 8.264,
-      "votes": 645,
+      "rating": 8.265,
+      "votes": 646,
       "overview": "The West Wing provides a glimpse into presidential politics in the nation's capital as it tells the stories of the members of a fictional presidential administration. These interesting characters have humor and dedication that touches the heart while the politics that they discuss touch on everyday life.",
       "poster": "https://image.tmdb.org/t/p/w500/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/67nEeu5DGCflZUFRiNNySISEtV9.jpg",
@@ -187,7 +187,7 @@
       "id": 84773,
       "title": "The Lord of the Rings: The Rings of Power",
       "rating": 7.223,
-      "votes": 4206,
+      "votes": 4213,
       "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
       "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
@@ -217,7 +217,7 @@
       "id": 79744,
       "title": "The Rookie",
       "rating": 8.53,
-      "votes": 3662,
+      "votes": 3663,
       "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
       "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
@@ -226,8 +226,8 @@
     {
       "id": 57243,
       "title": "Doctor Who",
-      "rating": 7.6,
-      "votes": 3538,
+      "rating": 7.637,
+      "votes": 3539,
       "overview": "The Doctor is a Time Lord: a 900 year old alien with 2 hearts, part of a gifted civilization who mastered time travel. The Doctor saves planets for a living—more of a hobby actually, and the Doctor's very, very good at it.",
       "poster": "https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vcFW09U4834DyFOeRZpsx9x1D3S.jpg",
@@ -236,8 +236,8 @@
     {
       "id": 1416,
       "title": "Grey's Anatomy",
-      "rating": 8.2,
-      "votes": 11163,
+      "rating": 8.198,
+      "votes": 11164,
       "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
       "poster": "https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
@@ -279,7 +279,7 @@
       "id": 1396,
       "title": "Breaking Bad",
       "rating": 8.96,
-      "votes": 19284,
+      "votes": 19292,
       "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
       "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
@@ -338,7 +338,7 @@
     {
       "id": 273240,
       "title": "Off Campus",
-      "rating": 8.832,
+      "rating": 8.8,
       "votes": 935,
       "overview": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
       "poster": "https://image.tmdb.org/t/p/w500/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
@@ -430,8 +430,8 @@
     {
       "id": 4614,
       "title": "NCIS",
-      "rating": 7.605,
-      "votes": 2636,
+      "rating": 7.604,
+      "votes": 2637,
       "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
       "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
