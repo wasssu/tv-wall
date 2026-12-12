@@ -1,173 +1,183 @@
 {
-  "updated": "2026-12-11T05:19:31.506005+00:00",
+  "updated": "2026-12-12T05:08:43.443575+00:00",
   "trending": [
     {
-      "id": 270596,
-      "title": "The Murder of JonBenét Ramsey",
+      "id": 256726,
+      "title": "Tantara",
       "rating": 6.8,
       "votes": 4,
-      "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
-      "poster": "https://image.tmdb.org/t/p/w500/2vFM9CuJEyiytSS9ni8X5dqtBBL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/1iXlTdOWpMeCHftkMFwUAG3w02s.jpg",
-      "release": "2026-12-10"
-    },
-    {
-      "id": 336108,
-      "title": "Grifters",
-      "rating": 2.0,
-      "votes": 3,
-      "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
-      "poster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
-      "release": "2026-12-09"
-    },
-    {
-      "id": 338215,
-      "title": "The Riot",
-      "rating": 6.429,
-      "votes": 7,
-      "overview": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
-      "poster": "https://image.tmdb.org/t/p/w500/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
-      "release": "2026-12-09"
-    },
-    {
-      "id": 250670,
-      "title": "Maxton Hall – The World Between Us",
-      "rating": 8.265,
-      "votes": 696,
-      "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-      "poster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "release": "2024-05-09"
-    },
-    {
-      "id": 64840,
-      "title": "Signal",
-      "rating": 8.1,
-      "votes": 216,
-      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-      "release": "2016-01-22"
-    },
-    {
-      "id": 331480,
-      "title": "Who the Hell Is Hamish?",
-      "rating": 5.5,
-      "votes": 2,
-      "overview": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
-      "poster": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
-      "release": "2026-12-10"
-    },
-    {
-      "id": 310818,
-      "title": "Yunchu's Vengeance",
-      "rating": 7.0,
-      "votes": 4,
-      "overview": "After being betrayed and killed in her first life, noblewoman Yun Chu is given a second chance and returns with a cold, calculated resolve. Using wit and subtle manipulation, she moves through the treacherous royal court to exact revenge on those who ruined her, while fighting to seize control of her own destiny in a world ruled by power and betrayal.",
-      "poster": "https://image.tmdb.org/t/p/w500/w7ESXIZRr53e09X9uJ6QugUk6it.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
-      "release": "2026-12-09"
-    },
-    {
-      "id": 107113,
-      "title": "Only Murders in the Building",
-      "rating": 8.4,
-      "votes": 2371,
-      "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-      "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-      "release": "2021-08-31"
-    },
-    {
-      "id": 124364,
-      "title": "FROM",
-      "rating": 8.486,
-      "votes": 4521,
-      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "release": "2022-02-20"
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
+      "release": "2026-12-11"
     },
     {
       "id": 259909,
       "title": "Dexter: Resurrection",
-      "rating": 8.547,
-      "votes": 812,
+      "rating": 8.542,
+      "votes": 816,
       "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "release": "2025-07-13"
     },
     {
+      "id": 270596,
+      "title": "The Murder of JonBenét Ramsey",
+      "rating": 7.25,
+      "votes": 8,
+      "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+      "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+      "release": "2026-12-10"
+    },
+    {
+      "id": 103540,
+      "title": "Percy Jackson and the Olympians",
+      "rating": 7.273,
+      "votes": 904,
+      "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+      "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+      "release": "2023-12-19"
+    },
+    {
       "id": 153312,
       "title": "Tulsa King",
-      "rating": 8.321,
-      "votes": 3006,
+      "rating": 8.3,
+      "votes": 3007,
       "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
       "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "release": "2022-11-13"
     },
     {
-      "id": 295778,
-      "title": "Scrubs",
-      "rating": 7.687,
-      "votes": 142,
-      "overview": "J.D. & Turk scrub in together for the first time in a long time–medicine has changed, interns have changed, but their bromance has stood the test of time. Characters new and old navigate the waters of Sacred Heart with laughter, heart and some surprises along the way.",
-      "poster": "https://image.tmdb.org/t/p/w500/jpDgSz2nkCrAUmis4KxAMv1kFTF.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
-      "release": "2026-02-25"
+      "id": 254630,
+      "title": "12 12 12",
+      "rating": 6.1,
+      "votes": 50,
+      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "release": "2026-11-12"
+    },
+    {
+      "id": 292741,
+      "title": "Nocturne",
+      "rating": 7.593,
+      "votes": 86,
+      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "release": "2026-10-29"
+    },
+    {
+      "id": 255834,
+      "title": "Garfield",
+      "rating": 0.0,
+      "votes": 0,
+      "overview": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+      "release": "2026-12-11"
+    },
+    {
+      "id": 257161,
+      "title": "Amazing Night",
+      "rating": 6.1,
+      "votes": 8,
+      "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+      "poster": "https://image.tmdb.org/t/p/w500/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
+      "release": "2024-06-28"
+    },
+    {
+      "id": 126027,
+      "title": "Ghosts",
+      "rating": 8.1,
+      "votes": 531,
+      "overview": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it’s also inhabited by spirits of previous residents -- whom only Samantha can see and hear.",
+      "poster": "https://image.tmdb.org/t/p/w500/8yBQYa6AdvMY5H9CiAv0HkvF3UE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/p5FOkor90VRBJEEhUMFdFdkixfe.jpg",
+      "release": "2021-10-07"
+    },
+    {
+      "id": 336108,
+      "title": "Grifters",
+      "rating": 4.0,
+      "votes": 4,
+      "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+      "poster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+      "release": "2026-12-09"
+    },
+    {
+      "id": 64840,
+      "title": "Signal",
+      "rating": 8.147,
+      "votes": 217,
+      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "release": "2016-01-22"
     }
   ],
   "popular": [
     {
       "id": 2734,
       "title": "Law & Order: Special Victims Unit",
-      "rating": 7.96,
-      "votes": 4441,
+      "rating": 7.959,
+      "votes": 4445,
       "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
       "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
       "release": "1999-09-20"
     },
     {
+      "id": 4614,
+      "title": "NCIS",
+      "rating": 7.601,
+      "votes": 2640,
+      "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
+      "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "release": "2003-09-23"
+    },
+    {
       "id": 22980,
       "title": "Watch What Happens Live with Andy Cohen",
-      "rating": 4.913,
-      "votes": 104,
+      "rating": 4.886,
+      "votes": 105,
       "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
       "poster": "https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
       "release": "2009-07-16"
     },
     {
-      "id": 456,
-      "title": "The Simpsons",
-      "rating": 8.031,
-      "votes": 11238,
-      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "poster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
-      "release": "1989-12-17"
-    },
-    {
       "id": 33238,
       "title": "Running Man",
-      "rating": 8.148,
-      "votes": 229,
+      "rating": 8.121,
+      "votes": 231,
       "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
       "poster": "https://image.tmdb.org/t/p/w500/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
       "release": "2010-07-11"
     },
     {
+      "id": 456,
+      "title": "The Simpsons",
+      "rating": 8.031,
+      "votes": 11241,
+      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "poster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+      "release": "1989-12-17"
+    },
+    {
       "id": 2261,
       "title": "The Tonight Show Starring Johnny Carson",
-      "rating": 7.5,
-      "votes": 102,
+      "rating": 7.481,
+      "votes": 103,
       "overview": "The Tonight Show Starring Johnny Carson is a talk show hosted by Johnny Carson under The Tonight Show franchise from 1962 to 1992. It originally aired during late-night. For its first ten years, Carson's Tonight Show was based in New York City with occasional trips to Burbank, California; in May 1972, the show moved permanently to Burbank, California. In 2002, The Tonight Show Starring Johnny Carson was ranked #12 on TV Guide's 50 Greatest TV Shows of All Time.",
       "poster": "https://image.tmdb.org/t/p/w500/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/qFfWFwfaEHzDLWLuttWiYq7Poy2.jpg",
@@ -176,42 +186,32 @@
     {
       "id": 59941,
       "title": "The Tonight Show Starring Jimmy Fallon",
-      "rating": 5.786,
-      "votes": 409,
+      "rating": 5.777,
+      "votes": 410,
       "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
       "poster": "https://image.tmdb.org/t/p/w500/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/i4OYRb5V13BrOnTPJGdyXWg4r0J.jpg",
       "release": "2014-02-17"
     },
     {
-      "id": 4057,
-      "title": "Criminal Minds",
-      "rating": 8.3,
-      "votes": 4246,
-      "overview": "An elite team of FBI profilers analyze the country's most twisted criminal minds, anticipating their next moves before they strike again. The Behavioral Analysis Unit's most experienced agent is David Rossi, a founding member of the BAU who returns to help the team solve new cases.",
-      "poster": "https://image.tmdb.org/t/p/w500/hWSb4UnIjlTvnvrP98NbFSO60HA.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg",
-      "release": "2005-09-22"
-    },
-    {
-      "id": 2224,
-      "title": "The Daily Show",
-      "rating": 6.43,
-      "votes": 687,
-      "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-      "poster": "https://image.tmdb.org/t/p/w500/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
-      "release": "1996-07-22"
-    },
-    {
       "id": 66732,
       "title": "Stranger Things",
       "rating": 8.536,
-      "votes": 22277,
+      "votes": 22284,
       "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
       "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
       "release": "2016-07-15"
+    },
+    {
+      "id": 2224,
+      "title": "The Daily Show",
+      "rating": 6.432,
+      "votes": 688,
+      "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
+      "poster": "https://image.tmdb.org/t/p/w500/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
+      "release": "1996-07-22"
     },
     {
       "id": 65733,
@@ -224,6 +224,16 @@
       "release": "2005-04-22"
     },
     {
+      "id": 1402,
+      "title": "The Walking Dead",
+      "rating": 8.076,
+      "votes": 18453,
+      "overview": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
+      "poster": "https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
+      "release": "2010-10-31"
+    },
+    {
       "id": 94722,
       "title": "Tagesschau",
       "rating": 6.8,
@@ -232,24 +242,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/7dFZJ2ZJJdcmkp05B9NWlqTJ5tq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/jWXrQstj7p3Wl5MfYWY6IHqRpDb.jpg",
       "release": "1952-12-26"
-    },
-    {
-      "id": 63770,
-      "title": "The Late Show with Stephen Colbert",
-      "rating": 6.098,
-      "votes": 378,
-      "overview": "Stephen Colbert brings his signature satire and comedy to The Late Show with Stephen Colbert, the #1 show in late night, where he talks with an eclectic mix of guests about what is new and relevant in the worlds of politics, entertainment, business, music, technology, and more. Featuring bandleader Jon Batiste with his band Stay Human, the Emmy Award-nominated show is broadcast from the historic Ed Sullivan Theater.",
-      "poster": "https://image.tmdb.org/t/p/w500/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/gMMnf8VRg3Z98WaFmOLr9Jk8pIs.jpg",
-      "release": "2015-09-08"
     }
   ],
   "top_rated": [
     {
       "id": 312359,
       "title": "Dragon Ball Super: Beerus",
-      "rating": 9.607,
-      "votes": 444,
+      "rating": 9.608,
+      "votes": 445,
       "overview": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super.",
       "poster": "https://image.tmdb.org/t/p/w500/AojgldgsOlzZV8ahyOzaiAjJWvV.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
@@ -258,7 +258,7 @@
     {
       "id": 276161,
       "title": "Teach You a Lesson",
-      "rating": 9.348,
+      "rating": 9.3,
       "votes": 1041,
       "overview": "An inspector from the Educational Rights Protection Bureau (ERPB) who is authorized by the government to use physical intervention and unconventional methods to discipline delinquent students and reform the educational system.",
       "poster": "https://image.tmdb.org/t/p/w500/fMECSPrTmRClSViMsXFYmiYIcWP.jpg",
@@ -268,8 +268,8 @@
     {
       "id": 299167,
       "title": "Dutton Ranch",
-      "rating": 9.103,
-      "votes": 679,
+      "rating": 9.1,
+      "votes": 680,
       "overview": "Rip Wheeler and Beth Dutton gamble everything on a new life in South Texas, but the promise of building a future far from the ghosts of Yellowstone quickly collides with brutal new realities and a rival ranch that will stop at nothing to protect its empire.",
       "poster": "https://image.tmdb.org/t/p/w500/xsiecCxd8lkcAluw0wWwbW5CwSv.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/ewlmL0nxo2lLqBj69upgp2gjHpV.jpg",
@@ -278,8 +278,8 @@
     {
       "id": 1396,
       "title": "Breaking Bad",
-      "rating": 8.96,
-      "votes": 19297,
+      "rating": 9.0,
+      "votes": 19307,
       "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
       "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
@@ -288,8 +288,8 @@
     {
       "id": 278573,
       "title": "Perfect Crown",
-      "rating": 8.935,
-      "votes": 248,
+      "rating": 8.9,
+      "votes": 249,
       "overview": "In 21st-century Korea under a constitutional monarchy, a chaebol heiress with everything but status tries to take control of her future after crossing paths with a lonely prince with nothing but his title. Together, bound by a contract marriage, they begin a class-defying romance to rewrite destiny.",
       "poster": "https://image.tmdb.org/t/p/w500/ocXkHSslrSWMz2ZJGl5MjF6dQr3.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/6ekykPwvAywJRjFEnUoCFWTO9O3.jpg",
@@ -308,8 +308,8 @@
     {
       "id": 85077,
       "title": "The Chosen",
-      "rating": 8.87,
-      "votes": 1110,
+      "rating": 8.9,
+      "votes": 1111,
       "overview": "The life of Christ through the eyes of those who encountered him.",
       "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
@@ -328,8 +328,8 @@
     {
       "id": 209867,
       "title": "Frieren: Beyond Journey's End",
-      "rating": 8.836,
-      "votes": 1052,
+      "rating": 8.8,
+      "votes": 1053,
       "overview": "After the party of heroes defeated the Demon King, they restored peace to the land and returned to lives of solitude. Generations pass, and the elven mage Frieren comes face to face with humanity's mortality. She takes on a new apprentice and promises to fulfill old friends' dying wishes. Can an elven mind make peace with the nature of life and death? Frieren embarks on her quest to find out.",
       "poster": "https://image.tmdb.org/t/p/w500/dqZENchTd7lp5zht7BdlqM7RBhD.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/rBOnrVlck7BIlGeWVlzYiZeg4l2.jpg",
@@ -346,16 +346,6 @@
       "release": "2026-05-13"
     },
     {
-      "id": 322430,
-      "title": "The Polygamist",
-      "rating": 8.8,
-      "votes": 220,
-      "overview": "Social media darling, Joyce, is the picture of marital perfection — until her cheating husband's conquests ignite a scandalous emotional meltdown.",
-      "poster": "https://image.tmdb.org/t/p/w500/vamznpYBCI9n7VhrI3mxuzff7XP.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/hGCQ0tsJMpKjfrnCyYY0kMY2kY1.jpg",
-      "release": "2026-06-12"
-    },
-    {
       "id": 219246,
       "title": "When Life Gives You Tangerines",
       "rating": 8.809,
@@ -364,39 +354,19 @@
       "poster": "https://image.tmdb.org/t/p/w500/1VC3sEFxYXYDqQUCAnvWfUsYg1s.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/a9qlroMOHewiDsUR93PYMVfpbF5.jpg",
       "release": "2025-03-07"
+    },
+    {
+      "id": 284833,
+      "title": "Avatar: Seven Havens",
+      "rating": 8.8,
+      "votes": 220,
+      "overview": "In a world shattered by a devastating cataclysm, a young Earthbender discovers she's the new Avatar after Korra. But in this dangerous era, that title marks her as humanity's destroyer, not its savior. Hunted by both human and spirit enemies, she and her long-lost twin must uncover their mysterious origins and save the Seven Havens before civilization's last strongholds collapse.",
+      "poster": "https://image.tmdb.org/t/p/w500/u62d0BPqsdv2TUDifcMmoePbHPL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+      "release": "2026-10-09"
     }
   ],
   "airing_today": [
-    {
-      "id": 22980,
-      "title": "Watch What Happens Live with Andy Cohen",
-      "rating": 4.913,
-      "votes": 104,
-      "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-      "poster": "https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
-      "release": "2009-07-16"
-    },
-    {
-      "id": 2224,
-      "title": "The Daily Show",
-      "rating": 6.43,
-      "votes": 687,
-      "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-      "poster": "https://image.tmdb.org/t/p/w500/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
-      "release": "1996-07-22"
-    },
-    {
-      "id": 61818,
-      "title": "Late Night with Seth Meyers",
-      "rating": 5.1,
-      "votes": 142,
-      "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has established a reputation for sharp wit and perfectly timed comedy, and has gained fame for his spot-on jokes and satire. Meyers takes his departure from \"SNL\" to his new post at \"Late Night,\" as Jimmy Fallon moves to \"The Tonight Show\".",
-      "poster": "https://image.tmdb.org/t/p/w500/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg",
-      "release": "2014-02-25"
-    },
     {
       "id": 206559,
       "title": "Binnelanders",
@@ -408,20 +378,10 @@
       "release": "2005-10-13"
     },
     {
-      "id": 11890,
-      "title": "Goede Tijden, Slechte Tijden",
-      "rating": 4.9,
-      "votes": 25,
-      "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
-      "poster": "https://image.tmdb.org/t/p/w500/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg",
-      "release": "1990-10-01"
-    },
-    {
       "id": 291,
       "title": "Coronation Street",
-      "rating": 5.3,
-      "votes": 122,
+      "rating": 5.268,
+      "votes": 123,
       "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
       "poster": "https://image.tmdb.org/t/p/w500/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg",
@@ -430,8 +390,8 @@
     {
       "id": 72879,
       "title": "Tomorrow Is Ours",
-      "rating": 6.2,
-      "votes": 77,
+      "rating": 6.154,
+      "votes": 78,
       "overview": "The story revolves around the people of Sète, France. Their lives are punctuated by family rivalries, romance and scenes from daily life, but also by plots involving police investigations, secrets and betrayals.",
       "poster": "https://image.tmdb.org/t/p/w500/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
@@ -448,24 +408,24 @@
       "release": "2018-08-27"
     },
     {
-      "id": 1871,
-      "title": "EastEnders",
-      "rating": 4.357,
-      "votes": 235,
-      "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
-      "poster": "https://image.tmdb.org/t/p/w500/ETFWCToRFx45vNAsNexh31ufSE.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/2jzrUm0vGW2TqJPds1PfZVRYrh7.jpg",
-      "release": "1985-02-19"
+      "id": 2912,
+      "title": "Jeopardy!",
+      "rating": 6.9,
+      "votes": 171,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "poster": "https://image.tmdb.org/t/p/w500/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
+      "release": "1984-09-10"
     },
     {
-      "id": 65701,
-      "title": "Good Mythical Morning",
-      "rating": 6.865,
-      "votes": 100,
-      "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
-      "poster": "https://image.tmdb.org/t/p/w500/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg",
-      "release": "2012-01-09"
+      "id": 112470,
+      "title": "Ici tout commence",
+      "rating": 6.8,
+      "votes": 93,
+      "overview": "This television drama series is centered around the prestigious culinary school of renowned chef Auguste Armand. The show follows the lives of students and staff as they navigate the challenges and pressures of the culinary world—delving into their personal and professional lives, revealing secrets, rivalries, and complex relationships.",
+      "poster": "https://image.tmdb.org/t/p/w500/umIMGX0BucQ0AFFd3NYrOaV1lMY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/vgeDRVpSUa4Hvovg4C6dgm4dfUW.jpg",
+      "release": "2020-11-02"
     },
     {
       "id": 2221,
@@ -478,14 +438,54 @@
       "release": "1997-08-11"
     },
     {
-      "id": 2912,
-      "title": "Jeopardy!",
-      "rating": 6.9,
-      "votes": 171,
-      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-      "poster": "https://image.tmdb.org/t/p/w500/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
-      "release": "1984-09-10"
+      "id": 65282,
+      "title": "Home Alone",
+      "rating": 7.2,
+      "votes": 19,
+      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+      "poster": "https://image.tmdb.org/t/p/w500/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
+      "release": "2013-03-22"
+    },
+    {
+      "id": 153312,
+      "title": "Tulsa King",
+      "rating": 8.3,
+      "votes": 3007,
+      "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "release": "2022-11-13"
+    },
+    {
+      "id": 1900,
+      "title": "LIVE with Kelly and Mark",
+      "rating": 5.644,
+      "votes": 52,
+      "overview": "A morning talk show with A-list celebrity guests, top-notch performances and one-of-a-kind segments that are unrivaled on daytime television, plus spontaneous, hilarious and unpredictable talk.",
+      "poster": "https://image.tmdb.org/t/p/w500/8eXDNLIhOGSoKCaIw9JJFNbnZ5x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/eNjzPQsNNPd8zluKTpv7Axhk8p4.jpg",
+      "release": "1988-09-05"
+    },
+    {
+      "id": 1220,
+      "title": "The Graham Norton Show",
+      "rating": 7.183,
+      "votes": 301,
+      "overview": "Each week celebrity guests join Irish comedian Graham Norton to discuss what's being going on around the world that week. The guests poke fun and share their opinions on the main news stories. Graham is often joined by a band or artist to play the show out.",
+      "poster": "https://image.tmdb.org/t/p/w500/vrbqaBXB8AALynQzpWz6JdCPEJS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg",
+      "release": "2007-02-22"
+    },
+    {
+      "id": 67824,
+      "title": "Quotidien",
+      "rating": 5.1,
+      "votes": 22,
+      "overview": "Quotidien (nicknamed \"The French Show with the Good Lighting\" abroad) is a French daily infotainment television program broadcast in the early evening on TMC since September 12, 2016. The show is hosted by Yann Barthès and produced by Bangumi. It consists of segments and reports produced by the team of commentators and journalists surrounding Yann Barthès and features daily guests including newsmakers, intellectuals, politicians, and French and international celebrities.",
+      "poster": "https://image.tmdb.org/t/p/w500/xhnbC13om5cMjt9niELHcZE1FEx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/vXOuULT4bESULFUkE7npIOSt777.jpg",
+      "release": "2016-09-12"
     }
   ]
 }
