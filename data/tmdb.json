@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T17:39:49.052185+00:00",
+  "updated": "2026-12-18T03:59:34.075345+00:00",
   "trending": [
     {
       "id": 337372,
       "title": "Eshref Tek",
-      "rating": 8.7,
-      "votes": 32,
+      "rating": 8.697,
+      "votes": 33,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
@@ -14,8 +14,8 @@
     {
       "id": 320759,
       "title": "Hide and See!",
-      "rating": 7.0,
-      "votes": 1,
+      "rating": 6.0,
+      "votes": 3,
       "overview": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
       "poster": "https://image.tmdb.org/t/p/w500/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
@@ -24,8 +24,8 @@
     {
       "id": 289729,
       "title": "Unaccustomed Earth",
-      "rating": 8.0,
-      "votes": 2,
+      "rating": 5.8,
+      "votes": 5,
       "overview": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
       "poster": "https://image.tmdb.org/t/p/w500/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
@@ -34,21 +34,11 @@
     {
       "id": 283220,
       "title": "Quiztopia",
-      "rating": 7.25,
-      "votes": 2,
+      "rating": 5.2,
+      "votes": 3,
       "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
       "poster": "https://image.tmdb.org/t/p/w500/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
-      "release": "2026-12-17"
-    },
-    {
-      "id": 297921,
-      "title": "Warriors Brisk in Snow",
-      "rating": 0.0,
-      "votes": 0,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/4fZU4OJM9WThYgE8PaG1AnywzvO.jpg",
       "release": "2026-12-17"
     },
     {
@@ -60,6 +50,26 @@
       "poster": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
       "release": "2026-12-17"
+    },
+    {
+      "id": 297921,
+      "title": "Warriors Brisk in Snow",
+      "rating": 10.0,
+      "votes": 1,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/4fZU4OJM9WThYgE8PaG1AnywzvO.jpg",
+      "release": "2026-12-17"
+    },
+    {
+      "id": 224377,
+      "title": "Harry Potter",
+      "rating": 0.0,
+      "votes": 0,
+      "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+      "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
+      "release": "2026-12-25"
     },
     {
       "id": 284200,
@@ -75,31 +85,21 @@
       "id": 249522,
       "title": "Beast Games",
       "rating": 7.3,
-      "votes": 265,
+      "votes": 267,
       "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
       "poster": "https://image.tmdb.org/t/p/w500/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
       "release": "2024-12-19"
     },
     {
-      "id": 224377,
-      "title": "Harry Potter",
-      "rating": 0.0,
-      "votes": 0,
-      "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
-      "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
-      "release": "2026-12-25"
-    },
-    {
-      "id": 230003,
-      "title": "The Cage",
-      "rating": 6.579,
-      "votes": 114,
-      "overview": "Dreaming of going pro, a young fighter struggles to be seen until an unexpected face-off lands him a shot at the big time — and a ruthless rivalry.",
-      "poster": "https://image.tmdb.org/t/p/w500/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
-      "release": "2024-11-08"
+      "id": 153312,
+      "title": "Tulsa King",
+      "rating": 8.317,
+      "votes": 3017,
+      "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "release": "2022-11-13"
     },
     {
       "id": 305156,
@@ -107,19 +107,19 @@
       "rating": 10.0,
       "votes": 1,
       "overview": "Traded to settle his father's huge casino debt, Talay braces for cruelty from his powerful new keeper, Akin—but finds unexpected care instead.",
-      "poster": "https://image.tmdb.org/t/p/w500/4givOVTIWLdTZEYXE93YSkNr040.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7PvzBWMmLXmRIo2DhRF9hhvGele.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/cPQdzgWaKlBfcLaFgA1k9QJsIOm.jpg",
       "release": "2026-12-17"
     },
     {
-      "id": 256726,
-      "title": "Tantara",
-      "rating": 7.8,
-      "votes": 15,
-      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
-      "release": "2026-12-11"
+      "id": 259909,
+      "title": "Dexter: Resurrection",
+      "rating": 8.548,
+      "votes": 825,
+      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "release": "2025-07-13"
     }
   ],
   "popular": [
@@ -206,8 +206,8 @@
     {
       "id": 456,
       "title": "The Simpsons",
-      "rating": 8.031,
-      "votes": 11256,
+      "rating": 8.03,
+      "votes": 11257,
       "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
       "poster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
@@ -258,8 +258,8 @@
     {
       "id": 276161,
       "title": "Teach You a Lesson",
-      "rating": 9.345,
-      "votes": 1046,
+      "rating": 9.344,
+      "votes": 1047,
       "overview": "An inspector from the Educational Rights Protection Bureau (ERPB) who is authorized by the government to use physical intervention and unconventional methods to discipline delinquent students and reform the educational system.",
       "poster": "https://image.tmdb.org/t/p/w500/fMECSPrTmRClSViMsXFYmiYIcWP.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/sGitHICLzIQQBiwE67lZLy6W67u.jpg",
@@ -279,7 +279,7 @@
       "id": 1396,
       "title": "Breaking Bad",
       "rating": 9.0,
-      "votes": 19342,
+      "votes": 19344,
       "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
       "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
@@ -308,8 +308,8 @@
     {
       "id": 85077,
       "title": "The Chosen",
-      "rating": 8.9,
-      "votes": 1113,
+      "rating": 8.873,
+      "votes": 1114,
       "overview": "The life of Christ through the eyes of those who encountered him.",
       "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
@@ -400,8 +400,8 @@
     {
       "id": 61818,
       "title": "Late Night with Seth Meyers",
-      "rating": 5.1,
-      "votes": 143,
+      "rating": 5.103,
+      "votes": 145,
       "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has established a reputation for sharp wit and perfectly timed comedy, and has gained fame for his spot-on jokes and satire. Meyers takes his departure from \"SNL\" to his new post at \"Late Night,\" as Jimmy Fallon moves to \"The Tonight Show\".",
       "poster": "https://image.tmdb.org/t/p/w500/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg",
@@ -440,8 +440,8 @@
     {
       "id": 2912,
       "title": "Jeopardy!",
-      "rating": 6.9,
-      "votes": 171,
+      "rating": 6.922,
+      "votes": 172,
       "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
       "poster": "https://image.tmdb.org/t/p/w500/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
