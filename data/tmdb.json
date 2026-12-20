@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T03:43:59.809170+00:00",
+  "updated": "2026-12-20T16:51:27.924794+00:00",
   "trending": [
     {
       "id": 296244,
       "title": "Frisco King",
-      "rating": 8.875,
-      "votes": 8,
+      "rating": 8.6,
+      "votes": 9,
       "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
       "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
@@ -14,8 +14,8 @@
     {
       "id": 259909,
       "title": "Dexter: Resurrection",
-      "rating": 8.548,
-      "votes": 828,
+      "rating": 8.549,
+      "votes": 832,
       "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
@@ -24,92 +24,62 @@
     {
       "id": 153312,
       "title": "Tulsa King",
-      "rating": 8.315,
-      "votes": 3026,
+      "rating": 8.316,
+      "votes": 3027,
       "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
       "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "release": "2022-11-13"
     },
     {
-      "id": 220542,
-      "title": "The Apothecary Diaries",
-      "rating": 8.68,
-      "votes": 735,
-      "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
-      "poster": "https://image.tmdb.org/t/p/w500/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-      "release": "2023-10-22"
+      "id": 253372,
+      "title": "The Institute",
+      "rating": 7.49,
+      "votes": 241,
+      "overview": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
+      "poster": "https://image.tmdb.org/t/p/w500/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
+      "release": "2025-07-13"
     },
     {
       "id": 73223,
       "title": "Black Clover",
-      "rating": 8.538,
-      "votes": 2357,
+      "rating": 8.5,
+      "votes": 2358,
       "overview": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
       "poster": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
       "release": "2017-10-03"
     },
     {
-      "id": 337372,
-      "title": "Eshref Tek",
-      "rating": 8.7,
-      "votes": 35,
-      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
-      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
-      "release": "2026-12-15"
-    },
-    {
-      "id": 256726,
-      "title": "Tantara",
-      "rating": 7.8,
-      "votes": 16,
-      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
-      "release": "2026-12-11"
-    },
-    {
-      "id": 236356,
-      "title": "Family Matters",
-      "rating": 8.0,
-      "votes": 41,
-      "overview": "A group of people with supernatural powers form a surrogate family to protect themselves from a criminal syndicate.",
-      "poster": "https://image.tmdb.org/t/p/w500/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
-      "release": "2024-11-29"
-    },
-    {
       "id": 224377,
       "title": "Harry Potter",
-      "rating": 0.5,
-      "votes": 1,
+      "rating": 5.2,
+      "votes": 2,
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
       "release": "2026-12-25"
     },
     {
-      "id": 346145,
-      "title": "Chasing Shadows",
-      "rating": 0.0,
-      "votes": 0,
-      "overview": "Inspired by true events, the series follows Habib, a charismatic Kuwaiti con artist who operates behind multiple fake identities—and the relentless Detective Jasser and his partner Lieutenant Sami, who track his trail of deception in a high-stakes game of cat and mouse.",
-      "poster": "https://image.tmdb.org/t/p/w500/2jGg93yyvWmqTrBpDnULJiHkVQQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg",
-      "release": "2026-12-18"
+      "id": 220542,
+      "title": "The Apothecary Diaries",
+      "rating": 8.7,
+      "votes": 736,
+      "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
+      "poster": "https://image.tmdb.org/t/p/w500/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+      "release": "2023-10-22"
     },
     {
-      "id": 254630,
-      "title": "12 12 12",
-      "rating": 6.093,
-      "votes": 54,
-      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-      "release": "2026-11-12"
+      "id": 256726,
+      "title": "Tantara",
+      "rating": 7.882,
+      "votes": 17,
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "release": "2026-12-11"
     },
     {
       "id": 259140,
@@ -120,6 +90,36 @@
       "poster": "https://image.tmdb.org/t/p/w500/cDThx8yRYbdPOSgHbjihS4q7GYc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
       "release": "2024-10-06"
+    },
+    {
+      "id": 254630,
+      "title": "12 12 12",
+      "rating": 6.1,
+      "votes": 54,
+      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "release": "2026-11-12"
+    },
+    {
+      "id": 236356,
+      "title": "Family Matters",
+      "rating": 8.048,
+      "votes": 42,
+      "overview": "A group of people with supernatural powers form a surrogate family to protect themselves from a criminal syndicate.",
+      "poster": "https://image.tmdb.org/t/p/w500/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
+      "release": "2024-11-29"
+    },
+    {
+      "id": 337372,
+      "title": "Eshref Tek",
+      "rating": 8.7,
+      "votes": 35,
+      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+      "release": "2026-12-15"
     }
   ],
   "popular": [
@@ -164,16 +164,6 @@
       "release": "1952-12-26"
     },
     {
-      "id": 65733,
-      "title": "Doraemon",
-      "rating": 8.049,
-      "votes": 276,
-      "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
-      "poster": "https://image.tmdb.org/t/p/w500/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg",
-      "release": "2005-04-22"
-    },
-    {
       "id": 2261,
       "title": "The Tonight Show Starring Johnny Carson",
       "rating": 7.395,
@@ -184,10 +174,20 @@
       "release": "1962-10-01"
     },
     {
+      "id": 65733,
+      "title": "Doraemon",
+      "rating": 8.049,
+      "votes": 276,
+      "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
+      "poster": "https://image.tmdb.org/t/p/w500/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg",
+      "release": "2005-04-22"
+    },
+    {
       "id": 59941,
       "title": "The Tonight Show Starring Jimmy Fallon",
-      "rating": 5.755,
-      "votes": 415,
+      "rating": 5.761,
+      "votes": 416,
       "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
       "poster": "https://image.tmdb.org/t/p/w500/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/i4OYRb5V13BrOnTPJGdyXWg4r0J.jpg",
@@ -279,7 +279,7 @@
       "id": 1396,
       "title": "Breaking Bad",
       "rating": 8.962,
-      "votes": 19355,
+      "votes": 19356,
       "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
       "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
@@ -368,24 +368,64 @@
   ],
   "airing_today": [
     {
-      "id": 65733,
-      "title": "Doraemon",
-      "rating": 8.049,
-      "votes": 276,
-      "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
-      "poster": "https://image.tmdb.org/t/p/w500/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg",
-      "release": "2005-04-22"
+      "id": 33238,
+      "title": "Running Man",
+      "rating": 8.1,
+      "votes": 232,
+      "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
+      "poster": "https://image.tmdb.org/t/p/w500/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
+      "release": "2010-07-11"
     },
     {
-      "id": 70672,
-      "title": "Men on a Mission",
-      "rating": 7.244,
-      "votes": 45,
-      "overview": "Male celebs play make-believe as high schoolers, welcoming star transfer students every week and engaging in battles of witty humor and slapstick.",
-      "poster": "https://image.tmdb.org/t/p/w500/2jIi55JtYKJTL1km8qHMuUilOWo.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/a8a8z4aJr40zYgRMfmSESppX2eO.jpg",
-      "release": "2015-12-05"
+      "id": 22980,
+      "title": "Watch What Happens Live with Andy Cohen",
+      "rating": 4.886,
+      "votes": 105,
+      "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
+      "poster": "https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
+      "release": "2009-07-16"
+    },
+    {
+      "id": 456,
+      "title": "The Simpsons",
+      "rating": 8.03,
+      "votes": 11262,
+      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "poster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+      "release": "1989-12-17"
+    },
+    {
+      "id": 2661,
+      "title": "Kamen Rider",
+      "rating": 6.442,
+      "votes": 113,
+      "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
+      "poster": "https://image.tmdb.org/t/p/w500/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
+      "release": "1971-04-03"
+    },
+    {
+      "id": 57775,
+      "title": "Chibi Maruko-chan",
+      "rating": 7.7,
+      "votes": 27,
+      "overview": "Meet Maruko, a sweet schoolgirl with a hefty dose of curiosity (and occasional laziness!). She sails through life in a cozy town alongside her loving parents, grandparents, and sister. Maruko has a band of loyal friends, including her closest pal, Tama-chan, but her playful and doting grandpa is at the heart of it all. Life is never dull in this charming series.",
+      "poster": "https://image.tmdb.org/t/p/w500/bfn54AAMuh47IFqeoco0jgeVH1a.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/vuajwjep1FxphPhMEWKv4bfrCnf.jpg",
+      "release": "1990-01-07"
+    },
+    {
+      "id": 72896,
+      "title": "My Little Old Boy",
+      "rating": 7.3,
+      "votes": 11,
+      "overview": "How much do you know about your grown up son? In Mom’s Diary, the daily lives of the grown up celebrity sons are closely observed by their mothers. Do you know why your son drinks so much these days? How much do you know about your son’s philosophy in his life style? Heart-warming moments of observational communication between a mother and a son can be seen on Mom’s Diary.",
+      "poster": "https://image.tmdb.org/t/p/w500/fgeWRIiigNHLxy3qEzM0HqNcFHT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/vrLDuQ5L45f7vFWpMT17WopdWx0.jpg",
+      "release": "2016-08-26"
     },
     {
       "id": 224,
@@ -398,14 +438,14 @@
       "release": "1964-08-22"
     },
     {
-      "id": 1667,
-      "title": "Saturday Night Live",
-      "rating": 6.9,
-      "votes": 564,
-      "overview": "A late-night live television sketch comedy and variety show created by Lorne Michaels. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory and newer cast members. Each episode is hosted by a celebrity guest, who usually delivers an opening monologue and performs in sketches with the cast, and features performances by a musical guest.",
-      "poster": "https://image.tmdb.org/t/p/w500/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg",
-      "release": "1975-10-11"
+      "id": 3034,
+      "title": "Scene of the Crime",
+      "rating": 6.2,
+      "votes": 128,
+      "overview": "Tatort is a long-running German/Austrian/Swiss crime television series set in various parts of these countries. The show is broadcast on the channels of ARD in Germany, ORF in Austria and SF1 in Switzerland.",
+      "poster": "https://image.tmdb.org/t/p/w500/yh43TKi9himQWhzrlWBxV8WjsFn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/A4iwF1mpDq8HScQ3MZMhMJuT93k.jpg",
+      "release": "1970-11-29"
     },
     {
       "id": 154770,
@@ -418,74 +458,34 @@
       "release": "2022-01-01"
     },
     {
-      "id": 78648,
-      "title": "Amazing Saturday",
+      "id": 64369,
+      "title": "TV Animal Farm",
       "rating": 7.6,
-      "votes": 10,
-      "overview": "A group of hungry celebrities listen to poppin’ tunes, from recent hits to all-time-favorites, to correctly dictate a part of the lyrics.\n\nThe songs may sound familiar, but the part they must dictate are unclear to the naked ear, as the lyrics are slurred, muffled by strong beats, etc.\n\nIf they get the lyrics right, they get to share exquisite regional dishes. But if they get them wrong, a professional eater gobbles it up instead.",
-      "poster": "https://image.tmdb.org/t/p/w500/nEwybsfZBSPjcZamPpKDTaTI5g.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/pNdUVPm6RwvG9Ycd2cuYpLbM7lk.jpg",
-      "release": "2018-04-07"
-    },
-    {
-      "id": 30983,
-      "title": "Detective Conan",
-      "rating": 8.0,
-      "votes": 809,
-      "overview": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
-      "poster": "https://image.tmdb.org/t/p/w500/iHfA63x7rFaWbP2C832uCe2r0zy.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
-      "release": "1996-01-08"
-    },
-    {
-      "id": 91121,
-      "title": "How Do You Play?",
-      "rating": 7.2,
-      "votes": 23,
-      "overview": "Yoo Jae-suk reunites the producing team of Infinite Challenge and presents you How Do You Play? The Indefinitely expanding YOONIVERSE, based on Yoo's blood, sweat, and tears, will entertain viewers at home. Let's follow Yoo and his friends' new projects every week.",
-      "poster": "https://image.tmdb.org/t/p/w500/dJd8LFodX9831AeRD3CzWklYcS5.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/dgutaqpLcLMoJInkbglyG8cLuji.jpg",
-      "release": "2019-07-27"
-    },
-    {
-      "id": 121651,
-      "title": "World Wonder Ring Stardom",
-      "rating": 8.8,
       "votes": 4,
-      "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-      "poster": "https://image.tmdb.org/t/p/w500/liGgY9uimx9jmv89x49jHtb8Ndl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/aFKa34eHIPoKxRxkEQLd6tKy9Ph.jpg",
-      "release": "2011-01-23"
+      "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+      "poster": "https://image.tmdb.org/t/p/w500/1KlFhfN7PEWXHo70w8XejLyNdam.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/v9vBuJPjCRKWij9ujdsc6gEQ7wD.jpg",
+      "release": "2001-05-06"
     },
     {
-      "id": 80736,
-      "title": "The Manager",
-      "rating": 5.5,
-      "votes": 6,
-      "overview": "We will get involved in every little detail of the stars’ lives. The managers who work closely with the stars reveal their mundane lives. Once the information is all revealed, the professional meddlers from various different fields are invited to make comments regarding even the smallest details. Lee Yeong Ja, Jun Hyun Moo, Song Eun I, Kim Saeng Min, Yang Se Hyeong and Yoo Byung Jae participate as the life meddlers along with the professionals.",
-      "poster": "https://image.tmdb.org/t/p/w500/jASfIetUKhrbqEEKBnjRjjgfuGK.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/o82rmThq339zBdO8Bd3gUyBic0o.jpg",
-      "release": "2018-03-10"
+      "id": 4026,
+      "title": "CBS News Sunday Morning",
+      "rating": 6.704,
+      "votes": 27,
+      "overview": "The sparkling notes of a trumpet fanfare and the familiar logo of the sun alert viewers that it's time for CBS's Sunday morning staple. Journalist Jane Pauley helms the show, taking over hosting duties from Charles Osgood, who spent 22 years on the job. A morning talk show, this program airs at a different pace and focuses much of its attention on the performing arts. After a quick update of the day's news and national weather, correspondents offer longer-length segments on a variety of topics, from architecture to ballet to music to pop culture to politics.",
+      "poster": "https://image.tmdb.org/t/p/w500/gwZg0jXns5LNo8wUosZOThmOCRl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/5stzCCL0Ya04gq3tYQ9wA6zb2Dq.jpg",
+      "release": "1979-01-28"
     },
     {
-      "id": 16807,
-      "title": "Jornal Nacional",
-      "rating": 7.0,
-      "votes": 9,
-      "overview": "Jornal Nacional is a Brazilian Emmy-winning primetime news program aired by Rede Globo since September 1, 1969. It was the first news program broadcast live by a television network throughout Brazil.",
-      "poster": "https://image.tmdb.org/t/p/w500/g0x9tcHp8SV8UH4yq40g5zu6phu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/m9lBl3aEn2nGt8qHQYL2sIJbvcB.jpg",
-      "release": "1969-09-01"
-    },
-    {
-      "id": 71026,
-      "title": "Super Wings",
-      "rating": 6.3,
-      "votes": 21,
-      "overview": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!",
-      "poster": "https://image.tmdb.org/t/p/w500/lu2DNsIQgn1Jb6djHvrqJSUQXXl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg",
-      "release": "2014-09-01"
+      "id": 259909,
+      "title": "Dexter: Resurrection",
+      "rating": 8.545,
+      "votes": 829,
+      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "release": "2025-07-13"
     }
   ]
 }
