@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:40:23.295391+00:00",
+  "updated": "2026-12-24T04:56:48.583517+00:00",
   "trending": [
     {
       "id": 337372,
@@ -8,28 +8,18 @@
       "votes": 47,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
       "release": "2026-12-15"
     },
     {
       "id": 254630,
       "title": "12 12 12",
-      "rating": 6.1,
-      "votes": 59,
+      "rating": 6.159,
+      "votes": 63,
       "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
       "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
       "release": "2026-11-12"
-    },
-    {
-      "id": 292741,
-      "title": "Nocturne",
-      "rating": 7.587,
-      "votes": 103,
-      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-      "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-      "release": "2026-10-29"
     },
     {
       "id": 224377,
@@ -42,24 +32,24 @@
       "release": "2026-12-25"
     },
     {
+      "id": 292741,
+      "title": "Nocturne",
+      "rating": 7.6,
+      "votes": 110,
+      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "release": "2026-10-29"
+    },
+    {
       "id": 259909,
       "title": "Dexter: Resurrection",
-      "rating": 8.56,
-      "votes": 845,
+      "rating": 8.562,
+      "votes": 846,
       "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "release": "2025-07-13"
-    },
-    {
-      "id": 64840,
-      "title": "Signal",
-      "rating": 8.1,
-      "votes": 219,
-      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-      "release": "2016-01-22"
     },
     {
       "id": 342075,
@@ -74,52 +64,62 @@
     {
       "id": 250670,
       "title": "Maxton Hall – The World Between Us",
-      "rating": 8.3,
-      "votes": 705,
+      "rating": 8.276,
+      "votes": 709,
       "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
       "poster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
       "release": "2024-05-09"
     },
     {
-      "id": 153312,
-      "title": "Tulsa King",
-      "rating": 8.316,
-      "votes": 3033,
-      "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-      "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "release": "2022-11-13"
-    },
-    {
-      "id": 344113,
-      "title": "Obsession",
-      "rating": 0.0,
-      "votes": 0,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/lJmiFiSllY9G3jJSZfkojJhzzkX.jpg",
-      "backdrop": null,
-      "release": null
+      "id": 64840,
+      "title": "Signal",
+      "rating": 8.1,
+      "votes": 219,
+      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "release": "2016-01-22"
     },
     {
       "id": 296244,
       "title": "Frisco King",
-      "rating": 8.4,
-      "votes": 20,
+      "rating": 8.609,
+      "votes": 23,
       "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
       "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
       "release": "2026-12-18"
     },
     {
-      "id": 249522,
-      "title": "Beast Games",
-      "rating": 7.3,
-      "votes": 270,
-      "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
-      "poster": "https://image.tmdb.org/t/p/w500/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-      "release": "2024-12-19"
+      "id": 130853,
+      "title": "Bad Monkey",
+      "rating": 7.185,
+      "votes": 257,
+      "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+      "poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+      "release": "2024-08-13"
+    },
+    {
+      "id": 124364,
+      "title": "FROM",
+      "rating": 8.482,
+      "votes": 4564,
+      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "release": "2022-02-20"
+    },
+    {
+      "id": 153312,
+      "title": "Tulsa King",
+      "rating": 8.317,
+      "votes": 3034,
+      "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "release": "2022-11-13"
     }
   ],
   "popular": [
@@ -127,31 +127,21 @@
       "id": 337372,
       "title": "Eshref Tek",
       "rating": 8.9,
-      "votes": 46,
+      "votes": 47,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
       "release": "2026-12-15"
     },
     {
       "id": 33238,
       "title": "Running Man",
-      "rating": 8.056,
+      "rating": 8.1,
       "votes": 234,
       "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
       "poster": "https://image.tmdb.org/t/p/w500/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
       "release": "2010-07-11"
-    },
-    {
-      "id": 22980,
-      "title": "Watch What Happens Live with Andy Cohen",
-      "rating": 4.886,
-      "votes": 105,
-      "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-      "poster": "https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
-      "release": "2009-07-16"
     },
     {
       "id": 94722,
@@ -164,16 +154,6 @@
       "release": "1952-12-26"
     },
     {
-      "id": 2261,
-      "title": "The Tonight Show Starring Johnny Carson",
-      "rating": 7.42,
-      "votes": 106,
-      "overview": "The Tonight Show Starring Johnny Carson is a talk show hosted by Johnny Carson under The Tonight Show franchise from 1962 to 1992. It originally aired during late-night. For its first ten years, Carson's Tonight Show was based in New York City with occasional trips to Burbank, California; in May 1972, the show moved permanently to Burbank, California. In 2002, The Tonight Show Starring Johnny Carson was ranked #12 on TV Guide's 50 Greatest TV Shows of All Time.",
-      "poster": "https://image.tmdb.org/t/p/w500/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qFfWFwfaEHzDLWLuttWiYq7Poy2.jpg",
-      "release": "1962-10-01"
-    },
-    {
       "id": 11890,
       "title": "Goede Tijden, Slechte Tijden",
       "rating": 4.8,
@@ -184,14 +164,44 @@
       "release": "1990-10-01"
     },
     {
+      "id": 22980,
+      "title": "Watch What Happens Live with Andy Cohen",
+      "rating": 4.886,
+      "votes": 105,
+      "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
+      "poster": "https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
+      "release": "2009-07-16"
+    },
+    {
+      "id": 1399,
+      "title": "Game of Thrones",
+      "rating": 8.477,
+      "votes": 28409,
+      "overview": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
+      "poster": "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
+      "release": "2011-04-17"
+    },
+    {
       "id": 65733,
       "title": "Doraemon",
-      "rating": 8.054,
+      "rating": 8.1,
       "votes": 278,
       "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
       "poster": "https://image.tmdb.org/t/p/w500/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg",
       "release": "2005-04-22"
+    },
+    {
+      "id": 2261,
+      "title": "The Tonight Show Starring Johnny Carson",
+      "rating": 7.42,
+      "votes": 106,
+      "overview": "The Tonight Show Starring Johnny Carson is a talk show hosted by Johnny Carson under The Tonight Show franchise from 1962 to 1992. It originally aired during late-night. For its first ten years, Carson's Tonight Show was based in New York City with occasional trips to Burbank, California; in May 1972, the show moved permanently to Burbank, California. In 2002, The Tonight Show Starring Johnny Carson was ranked #12 on TV Guide's 50 Greatest TV Shows of All Time.",
+      "poster": "https://image.tmdb.org/t/p/w500/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qFfWFwfaEHzDLWLuttWiYq7Poy2.jpg",
+      "release": "1962-10-01"
     },
     {
       "id": 59941,
@@ -204,52 +214,42 @@
       "release": "2014-02-17"
     },
     {
-      "id": 2224,
-      "title": "The Daily Show",
-      "rating": 6.4,
-      "votes": 692,
-      "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-      "poster": "https://image.tmdb.org/t/p/w500/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
-      "release": "1996-07-22"
-    },
-    {
-      "id": 1399,
-      "title": "Game of Thrones",
-      "rating": 8.476,
-      "votes": 28401,
-      "overview": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
-      "poster": "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
-      "release": "2011-04-17"
-    },
-    {
-      "id": 206559,
-      "title": "Binnelanders",
-      "rating": 5.466,
-      "votes": 116,
-      "overview": "A South African Afrikaans soap opera. It is set in and around the fictional private hospital, Binneland Kliniek, in Pretoria, and the storyline follows the trials, trauma and tribulations of the staff and patients of the hospital.",
-      "poster": "https://image.tmdb.org/t/p/w500/3bzECfllho8PphdYujLUIuhncJD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg",
-      "release": "2005-10-13"
-    },
-    {
       "id": 2734,
       "title": "Law & Order: Special Victims Unit",
-      "rating": 7.961,
+      "rating": 8.0,
       "votes": 4453,
       "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
       "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
       "release": "1999-09-20"
+    },
+    {
+      "id": 72879,
+      "title": "Tomorrow Is Ours",
+      "rating": 6.089,
+      "votes": 79,
+      "overview": "The story revolves around the people of Sète, France. Their lives are punctuated by family rivalries, romance and scenes from daily life, but also by plots involving police investigations, secrets and betrayals.",
+      "poster": "https://image.tmdb.org/t/p/w500/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
+      "release": "2017-07-17"
+    },
+    {
+      "id": 2224,
+      "title": "The Daily Show",
+      "rating": 6.437,
+      "votes": 693,
+      "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
+      "poster": "https://image.tmdb.org/t/p/w500/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
+      "release": "1996-07-22"
     }
   ],
   "top_rated": [
     {
       "id": 312359,
       "title": "Dragon Ball Super: Beerus",
-      "rating": 9.607,
-      "votes": 449,
+      "rating": 9.608,
+      "votes": 450,
       "overview": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super.",
       "poster": "https://image.tmdb.org/t/p/w500/3brrJ6mSESdGh1uo2YON9tDVXXB.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
@@ -278,8 +278,8 @@
     {
       "id": 1396,
       "title": "Breaking Bad",
-      "rating": 9.0,
-      "votes": 19388,
+      "rating": 8.962,
+      "votes": 19390,
       "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
       "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
@@ -298,7 +298,7 @@
     {
       "id": 229544,
       "title": "Among Us",
-      "rating": 8.926,
+      "rating": 8.9,
       "votes": 224,
       "overview": "Eccentric, monochromatic crewmates of a ship transporting junk across the galaxy must root out an Impostor in their midst before they fall victim to its villainous designs.",
       "poster": "https://image.tmdb.org/t/p/w500/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
@@ -308,8 +308,8 @@
     {
       "id": 85077,
       "title": "The Chosen",
-      "rating": 8.9,
-      "votes": 1119,
+      "rating": 8.875,
+      "votes": 1120,
       "overview": "The life of Christ through the eyes of those who encountered him.",
       "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
@@ -328,8 +328,8 @@
     {
       "id": 279246,
       "title": "The Remarried Empress",
-      "rating": 8.833,
-      "votes": 221,
+      "rating": 8.838,
+      "votes": 222,
       "overview": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
       "poster": "https://image.tmdb.org/t/p/w500/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
@@ -338,7 +338,7 @@
     {
       "id": 209867,
       "title": "Frieren: Beyond Journey's End",
-      "rating": 8.83,
+      "rating": 8.8,
       "votes": 1063,
       "overview": "After the party of heroes defeated the Demon King, they restored peace to the land and returned to lives of solitude. Generations pass, and the elven mage Frieren comes face to face with humanity's mortality. She takes on a new apprentice and promises to fulfill old friends' dying wishes. Can an elven mind make peace with the nature of life and death? Frieren embarks on her quest to find out.",
       "poster": "https://image.tmdb.org/t/p/w500/dqZENchTd7lp5zht7BdlqM7RBhD.jpg",
@@ -348,8 +348,8 @@
     {
       "id": 273240,
       "title": "Off Campus",
-      "rating": 8.823,
-      "votes": 945,
+      "rating": 8.8,
+      "votes": 946,
       "overview": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
       "poster": "https://image.tmdb.org/t/p/w500/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/cdD0InWMH4e6AxceQs93fQRYsfO.jpg",
