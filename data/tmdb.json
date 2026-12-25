@@ -1,41 +1,81 @@
 {
-  "updated": "2026-12-25T04:43:29.610593+00:00",
+  "updated": "2026-12-25T18:20:13.781779+00:00",
   "trending": [
     {
       "id": 224377,
       "title": "Harry Potter",
-      "rating": 6.594,
-      "votes": 16,
+      "rating": 7.1,
+      "votes": 66,
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/mXFq1Njk2qSIIe2ujTSQL4Mz55y.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
       "release": "2026-12-25"
     },
     {
       "id": 82596,
       "title": "Emily in Paris",
       "rating": 7.5,
-      "votes": 1632,
+      "votes": 1635,
       "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
       "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
       "release": "2020-10-02"
+    },
+    {
+      "id": 259909,
+      "title": "Dexter: Resurrection",
+      "rating": 8.562,
+      "votes": 848,
+      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "release": "2025-07-13"
+    },
+    {
+      "id": 256726,
+      "title": "Tantara",
+      "rating": 7.773,
+      "votes": 22,
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "release": "2026-12-11"
     },
     {
       "id": 254630,
       "title": "12 12 12",
-      "rating": 6.2,
-      "votes": 63,
+      "rating": 6.215,
+      "votes": 65,
       "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
       "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
       "release": "2026-11-12"
     },
     {
+      "id": 337372,
+      "title": "Eshref Tek",
+      "rating": 8.8,
+      "votes": 51,
+      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+      "release": "2026-12-15"
+    },
+    {
+      "id": 302986,
+      "title": "On Your Ground",
+      "rating": 0.0,
+      "votes": 0,
+      "overview": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
+      "poster": "https://image.tmdb.org/t/p/w500/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg",
+      "release": "2026-12-25"
+    },
+    {
       "id": 294484,
       "title": "Us in Wonderland",
-      "rating": 9.0,
-      "votes": 1,
+      "rating": 4.75,
+      "votes": 2,
       "overview": "Lin Sanjiu and her companions are evolved humans with superhuman abilities who travel through different instances in search of the truth behind the crisis and a way to save humanity.",
       "poster": "https://image.tmdb.org/t/p/w500/mkWgTOVB5WUNMoLnhdtvaTrOnP7.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
@@ -44,89 +84,49 @@
     {
       "id": 297430,
       "title": "Purple Dahlia",
-      "rating": 9.0,
-      "votes": 1,
+      "rating": 9.5,
+      "votes": 2,
       "overview": "At the lowest point in her life, businesswoman Xin Lihua crosses paths with the younger Qiu Yue. His persistent advances and subtle tests stir emotions she can hardly contain. When their secret relationship comes to light, it sends shockwaves through her life. Faced with fierce opposition from those around her, Lihua defies them all, openly embracing her love for Qiu Yue and refusing to let others dictate her fate. But when the secrets behind Qiu Yue's true identity begin to unravel, Lihua, once again betrayed, decides to turn him into a pawn in her game, using him to reclaim control of her own life. Yet Qiu Yue has already fallen for her amid their constant push and pull. What began as a calculated approach has gradually blossomed into an uncontrollable passion. Caught between love and ambition, the two become entangled in a turbulent game of desire, betrayal, and conflicting interests, unable to break free from each other.",
       "poster": "https://image.tmdb.org/t/p/w500/26EALpY7vBaaboL9YE9HMopp5LE.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
       "release": "2026-12-24"
     },
     {
-      "id": 337372,
-      "title": "Eshref Tek",
-      "rating": 8.824,
-      "votes": 51,
-      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
-      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
-      "release": "2026-12-15"
-    },
-    {
-      "id": 259909,
-      "title": "Dexter: Resurrection",
-      "rating": 8.56,
-      "votes": 847,
-      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "release": "2025-07-13"
-    },
-    {
-      "id": 292741,
-      "title": "Nocturne",
-      "rating": 7.526,
-      "votes": 117,
-      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-      "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-      "release": "2026-10-29"
-    },
-    {
-      "id": 64840,
-      "title": "Signal",
-      "rating": 8.1,
-      "votes": 219,
-      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-      "release": "2016-01-22"
-    },
-    {
       "id": 296244,
       "title": "Frisco King",
       "rating": 8.6,
-      "votes": 23,
+      "votes": 25,
       "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
       "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
       "release": "2026-12-18"
     },
     {
+      "id": 292741,
+      "title": "Nocturne",
+      "rating": 7.55,
+      "votes": 121,
+      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "release": "2026-10-29"
+    },
+    {
       "id": 283428,
       "title": "The Ramparts of Ice",
-      "rating": 8.745,
+      "rating": 8.7,
       "votes": 96,
       "overview": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
       "poster": "https://image.tmdb.org/t/p/w500/rke9UC2QrogvxiQD9TGpbvqDosi.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
       "release": "2026-04-02"
-    },
-    {
-      "id": 153312,
-      "title": "Tulsa King",
-      "rating": 8.316,
-      "votes": 3035,
-      "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-      "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "release": "2022-11-13"
     }
   ],
   "popular": [
     {
       "id": 337372,
       "title": "Eshref Tek",
-      "rating": 8.824,
+      "rating": 8.8,
       "votes": 51,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
@@ -298,8 +298,8 @@
     {
       "id": 229544,
       "title": "Among Us",
-      "rating": 8.9,
-      "votes": 224,
+      "rating": 8.931,
+      "votes": 225,
       "overview": "Eccentric, monochromatic crewmates of a ship transporting junk across the galaxy must root out an Impostor in their midst before they fall victim to its villainous designs.",
       "poster": "https://image.tmdb.org/t/p/w500/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
@@ -368,16 +368,6 @@
   ],
   "airing_today": [
     {
-      "id": 11890,
-      "title": "Goede Tijden, Slechte Tijden",
-      "rating": 4.8,
-      "votes": 26,
-      "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
-      "poster": "https://image.tmdb.org/t/p/w500/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/zODSh29kHeo4CFzD2JWqlVmYU3K.jpg",
-      "release": "1990-10-01"
-    },
-    {
       "id": 72879,
       "title": "Tomorrow Is Ours",
       "rating": 6.089,
@@ -408,16 +398,6 @@
       "release": "1960-12-09"
     },
     {
-      "id": 1871,
-      "title": "EastEnders",
-      "rating": 4.4,
-      "votes": 237,
-      "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
-      "poster": "https://image.tmdb.org/t/p/w500/ETFWCToRFx45vNAsNexh31ufSE.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/2jzrUm0vGW2TqJPds1PfZVRYrh7.jpg",
-      "release": "1985-02-19"
-    },
-    {
       "id": 112470,
       "title": "Ici tout commence",
       "rating": 6.697,
@@ -428,9 +408,29 @@
       "release": "2020-11-02"
     },
     {
+      "id": 16807,
+      "title": "Jornal Nacional",
+      "rating": 7.0,
+      "votes": 9,
+      "overview": "Jornal Nacional is a Brazilian Emmy-winning primetime news program aired by Rede Globo since September 1, 1969. It was the first news program broadcast live by a television network throughout Brazil.",
+      "poster": "https://image.tmdb.org/t/p/w500/g0x9tcHp8SV8UH4yq40g5zu6phu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/m9lBl3aEn2nGt8qHQYL2sIJbvcB.jpg",
+      "release": "1969-09-01"
+    },
+    {
+      "id": 1871,
+      "title": "EastEnders",
+      "rating": 4.4,
+      "votes": 237,
+      "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
+      "poster": "https://image.tmdb.org/t/p/w500/ETFWCToRFx45vNAsNexh31ufSE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/2jzrUm0vGW2TqJPds1PfZVRYrh7.jpg",
+      "release": "1985-02-19"
+    },
+    {
       "id": 2912,
       "title": "Jeopardy!",
-      "rating": 6.9,
+      "rating": 6.922,
       "votes": 172,
       "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
       "poster": "https://image.tmdb.org/t/p/w500/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
@@ -448,14 +448,14 @@
       "release": "2018-08-27"
     },
     {
-      "id": 16807,
-      "title": "Jornal Nacional",
-      "rating": 7.0,
-      "votes": 9,
-      "overview": "Jornal Nacional is a Brazilian Emmy-winning primetime news program aired by Rede Globo since September 1, 1969. It was the first news program broadcast live by a television network throughout Brazil.",
-      "poster": "https://image.tmdb.org/t/p/w500/g0x9tcHp8SV8UH4yq40g5zu6phu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/m9lBl3aEn2nGt8qHQYL2sIJbvcB.jpg",
-      "release": "1969-09-01"
+      "id": 65282,
+      "title": "Home Alone",
+      "rating": 7.2,
+      "votes": 19,
+      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+      "poster": "https://image.tmdb.org/t/p/w500/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
+      "release": "2013-03-22"
     },
     {
       "id": 1900,
@@ -468,24 +468,24 @@
       "release": "1988-09-05"
     },
     {
-      "id": 55216,
-      "title": "Scènes de ménages",
-      "rating": 5.8,
-      "votes": 34,
-      "overview": "Scènes de ménages depicts the daily lives of several couples from different generations, illustrating with humor their arguments, tender moments and little idiosyncrasies. Each episode is made up of short sketches, in which the characters exchange scathing retorts and funny situations.",
-      "poster": "https://image.tmdb.org/t/p/w500/3pWAyqQWXqIFrwrnrRCg0CkBIH5.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/pnTYmGcsJBgQyI6qB8wHyvbuHBW.jpg",
-      "release": "2009-11-09"
+      "id": 235484,
+      "title": "Suidooster",
+      "rating": 7.0,
+      "votes": 24,
+      "overview": "Suidooster is a South African television soap opera produced by Suidooster Films which revolves around a matriarch, her family, friends and the people of Suidooster, a small shopping and business centre in the fictional Cape Town suburb of Ruiterbosch.",
+      "poster": "https://image.tmdb.org/t/p/w500/sS0N6EfeaeykTpvVwIDEtB07SNr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/ynd225o8GuCahYGjHtFdEt8Xizm.jpg",
+      "release": "2015-11-16"
     },
     {
-      "id": 2527,
-      "title": "Emmerdale",
-      "rating": 4.3,
-      "votes": 100,
-      "overview": "The lives of several families in the Yorkshire Dales revolve around a farm and the nearby village. With murders, affairs, lies, deceit, laughter and tears, it's all there in the village.",
-      "poster": "https://image.tmdb.org/t/p/w500/4elMyMe6W782VxXr5R1BmWDoqSg.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/kkyrixKwSU6fHCUOD9QJj6XKYmi.jpg",
-      "release": "1972-10-16"
+      "id": 154770,
+      "title": "Hello Saturday",
+      "rating": 6.2,
+      "votes": 12,
+      "overview": "\"Hello, Saturday\" is the rebranding of the popular Chinese show \"Happy Camp\", hosted by He Jiong and with a fixed group of regular celebrity members.\n\nThe program showcases the talent of various stars as well as social topics through creative and diverse content and games. It aims to spread positive energy while keeping up with the current trends and leading youth culture.",
+      "poster": "https://image.tmdb.org/t/p/w500/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/pvOI0jUuBVigqNTXClGGhIK2dSk.jpg",
+      "release": "2022-01-01"
     }
   ]
 }
