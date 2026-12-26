@@ -1,65 +1,35 @@
 {
-  "updated": "2026-12-25T18:20:13.781779+00:00",
+  "updated": "2026-12-26T04:40:38.415080+00:00",
   "trending": [
     {
       "id": 224377,
       "title": "Harry Potter",
-      "rating": 7.1,
-      "votes": 66,
+      "rating": 7.541,
+      "votes": 133,
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
       "release": "2026-12-25"
     },
     {
-      "id": 82596,
-      "title": "Emily in Paris",
-      "rating": 7.5,
-      "votes": 1635,
-      "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-      "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
-      "release": "2020-10-02"
-    },
-    {
       "id": 259909,
       "title": "Dexter: Resurrection",
-      "rating": 8.562,
-      "votes": 848,
+      "rating": 8.565,
+      "votes": 849,
       "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "release": "2025-07-13"
     },
     {
-      "id": 256726,
-      "title": "Tantara",
-      "rating": 7.773,
-      "votes": 22,
-      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
-      "release": "2026-12-11"
-    },
-    {
-      "id": 254630,
-      "title": "12 12 12",
-      "rating": 6.215,
-      "votes": 65,
-      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-      "release": "2026-11-12"
-    },
-    {
-      "id": 337372,
-      "title": "Eshref Tek",
-      "rating": 8.8,
-      "votes": 51,
-      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
-      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
-      "release": "2026-12-15"
+      "id": 82596,
+      "title": "Emily in Paris",
+      "rating": 7.517,
+      "votes": 1636,
+      "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+      "release": "2020-10-02"
     },
     {
       "id": 302986,
@@ -72,14 +42,44 @@
       "release": "2026-12-25"
     },
     {
-      "id": 294484,
-      "title": "Us in Wonderland",
-      "rating": 4.75,
-      "votes": 2,
-      "overview": "Lin Sanjiu and her companions are evolved humans with superhuman abilities who travel through different instances in search of the truth behind the crisis and a way to save humanity.",
-      "poster": "https://image.tmdb.org/t/p/w500/mkWgTOVB5WUNMoLnhdtvaTrOnP7.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
-      "release": "2026-12-24"
+      "id": 296244,
+      "title": "Frisco King",
+      "rating": 8.673,
+      "votes": 26,
+      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "release": "2026-12-18"
+    },
+    {
+      "id": 256726,
+      "title": "Tantara",
+      "rating": 7.7,
+      "votes": 23,
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "release": "2026-12-11"
+    },
+    {
+      "id": 337372,
+      "title": "Eshref Tek",
+      "rating": 8.846,
+      "votes": 52,
+      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+      "release": "2026-12-15"
+    },
+    {
+      "id": 254630,
+      "title": "12 12 12",
+      "rating": 6.1,
+      "votes": 70,
+      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+      "release": "2026-11-12"
     },
     {
       "id": 297430,
@@ -92,26 +92,6 @@
       "release": "2026-12-24"
     },
     {
-      "id": 296244,
-      "title": "Frisco King",
-      "rating": 8.6,
-      "votes": 25,
-      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "release": "2026-12-18"
-    },
-    {
-      "id": 292741,
-      "title": "Nocturne",
-      "rating": 7.55,
-      "votes": 121,
-      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-      "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-      "release": "2026-10-29"
-    },
-    {
       "id": 283428,
       "title": "The Ramparts of Ice",
       "rating": 8.7,
@@ -120,6 +100,26 @@
       "poster": "https://image.tmdb.org/t/p/w500/rke9UC2QrogvxiQD9TGpbvqDosi.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
       "release": "2026-04-02"
+    },
+    {
+      "id": 294484,
+      "title": "Us in Wonderland",
+      "rating": 4.75,
+      "votes": 2,
+      "overview": "Lin Sanjiu and her companions are evolved humans with superhuman abilities who travel through different instances in search of the truth behind the crisis and a way to save humanity.",
+      "poster": "https://image.tmdb.org/t/p/w500/mkWgTOVB5WUNMoLnhdtvaTrOnP7.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
+      "release": "2026-12-24"
+    },
+    {
+      "id": 64840,
+      "title": "Signal",
+      "rating": 8.1,
+      "votes": 219,
+      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "release": "2016-01-22"
     }
   ],
   "popular": [
@@ -174,6 +174,16 @@
       "release": "2009-07-16"
     },
     {
+      "id": 72879,
+      "title": "Tomorrow Is Ours",
+      "rating": 6.089,
+      "votes": 79,
+      "overview": "The story revolves around the people of Sète, France. Their lives are punctuated by family rivalries, romance and scenes from daily life, but also by plots involving police investigations, secrets and betrayals.",
+      "poster": "https://image.tmdb.org/t/p/w500/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
+      "release": "2017-07-17"
+    },
+    {
       "id": 65733,
       "title": "Doraemon",
       "rating": 8.1,
@@ -182,6 +192,26 @@
       "poster": "https://image.tmdb.org/t/p/w500/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg",
       "release": "2005-04-22"
+    },
+    {
+      "id": 50821,
+      "title": "Among Friends",
+      "rating": 3.786,
+      "votes": 21,
+      "overview": "Miklós introduces viewers into the world of Money and Charm.",
+      "poster": "https://image.tmdb.org/t/p/w500/mT6VFzwGPddwGjWGxzNOy4JVL8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/hHMWfDlqKisD5zVcZfz3KEw5U3v.jpg",
+      "release": "1998-10-26"
+    },
+    {
+      "id": 2734,
+      "title": "Law & Order: Special Victims Unit",
+      "rating": 7.959,
+      "votes": 4455,
+      "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+      "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+      "release": "1999-09-20"
     },
     {
       "id": 2261,
@@ -194,54 +224,24 @@
       "release": "1962-10-01"
     },
     {
-      "id": 72879,
-      "title": "Tomorrow Is Ours",
-      "rating": 6.089,
-      "votes": 79,
-      "overview": "The story revolves around the people of Sète, France. Their lives are punctuated by family rivalries, romance and scenes from daily life, but also by plots involving police investigations, secrets and betrayals.",
-      "poster": "https://image.tmdb.org/t/p/w500/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
-      "release": "2017-07-17"
-    },
-    {
-      "id": 2734,
-      "title": "Law & Order: Special Victims Unit",
-      "rating": 7.961,
-      "votes": 4454,
-      "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-      "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-      "release": "1999-09-20"
+      "id": 13945,
+      "title": "Gute Zeiten, schlechte Zeiten",
+      "rating": 5.385,
+      "votes": 52,
+      "overview": "Gute Zeiten, schlechte Zeiten is a long-running German television soap opera, first broadcast on RTL in 1992. The programme concerns the lives of a fictional neighborhood in Germany's capital city Berlin. Over the years the soap opera tends to have an overhaul of young people in their late teens and early twenties; targeting a young viewership.",
+      "poster": "https://image.tmdb.org/t/p/w500/qujVFLAlBnPU9mZElV4NZgL8iXT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/ottT2Yt0OfHiHp3PHJTLNVV8JPE.jpg",
+      "release": "1992-05-11"
     },
     {
       "id": 1399,
       "title": "Game of Thrones",
       "rating": 8.476,
-      "votes": 28420,
+      "votes": 28424,
       "overview": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
       "poster": "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
       "release": "2011-04-17"
-    },
-    {
-      "id": 59941,
-      "title": "The Tonight Show Starring Jimmy Fallon",
-      "rating": 5.8,
-      "votes": 416,
-      "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-      "poster": "https://image.tmdb.org/t/p/w500/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/i4OYRb5V13BrOnTPJGdyXWg4r0J.jpg",
-      "release": "2014-02-17"
-    },
-    {
-      "id": 50821,
-      "title": "Among Friends",
-      "rating": 3.786,
-      "votes": 21,
-      "overview": "Miklós introduces viewers into the world of Money and Charm.",
-      "poster": "https://image.tmdb.org/t/p/w500/mT6VFzwGPddwGjWGxzNOy4JVL8.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/hHMWfDlqKisD5zVcZfz3KEw5U3v.jpg",
-      "release": "1998-10-26"
     }
   ],
   "top_rated": [
@@ -258,8 +258,8 @@
     {
       "id": 276161,
       "title": "Teach You a Lesson",
-      "rating": 9.3,
-      "votes": 1054,
+      "rating": 9.336,
+      "votes": 1055,
       "overview": "An inspector from the Educational Rights Protection Bureau (ERPB) who is authorized by the government to use physical intervention and unconventional methods to discipline delinquent students and reform the educational system.",
       "poster": "https://image.tmdb.org/t/p/w500/fMECSPrTmRClSViMsXFYmiYIcWP.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/sGitHICLzIQQBiwE67lZLy6W67u.jpg",
@@ -278,8 +278,8 @@
     {
       "id": 1396,
       "title": "Breaking Bad",
-      "rating": 8.962,
-      "votes": 19398,
+      "rating": 8.963,
+      "votes": 19407,
       "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
       "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
@@ -308,8 +308,8 @@
     {
       "id": 85077,
       "title": "The Chosen",
-      "rating": 8.875,
-      "votes": 1120,
+      "rating": 8.874,
+      "votes": 1121,
       "overview": "The life of Christ through the eyes of those who encountered him.",
       "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
@@ -328,8 +328,8 @@
     {
       "id": 279246,
       "title": "The Remarried Empress",
-      "rating": 8.838,
-      "votes": 222,
+      "rating": 8.843,
+      "votes": 223,
       "overview": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
       "poster": "https://image.tmdb.org/t/p/w500/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
@@ -348,8 +348,8 @@
     {
       "id": 273240,
       "title": "Off Campus",
-      "rating": 8.8,
-      "votes": 948,
+      "rating": 8.819,
+      "votes": 949,
       "overview": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
       "poster": "https://image.tmdb.org/t/p/w500/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/cdD0InWMH4e6AxceQs93fQRYsfO.jpg",
@@ -431,7 +431,7 @@
       "id": 2912,
       "title": "Jeopardy!",
       "rating": 6.922,
-      "votes": 172,
+      "votes": 173,
       "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
       "poster": "https://image.tmdb.org/t/p/w500/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
