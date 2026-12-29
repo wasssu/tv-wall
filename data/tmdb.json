@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-28T21:58:59.738753+00:00",
+  "updated": "2026-12-29T05:58:46.865037+00:00",
   "trending": [
     {
       "id": 224377,
       "title": "Harry Potter",
-      "rating": 7.909,
-      "votes": 345,
+      "rating": 7.9,
+      "votes": 355,
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
       "release": "2026-12-25"
+    },
+    {
+      "id": 64840,
+      "title": "Signal",
+      "rating": 8.105,
+      "votes": 220,
+      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "release": "2016-01-22"
     },
     {
       "id": 224021,
@@ -32,54 +42,14 @@
       "release": "2025-07-13"
     },
     {
-      "id": 341099,
-      "title": "Spirit Circle",
-      "rating": 6.667,
-      "votes": 3,
-      "overview": "Fuuta learns he's tied to a transfer student through past lives, and she vows to destroy his soul for its sin.",
-      "poster": "https://image.tmdb.org/t/p/w500/p6m72lwAFGxhIYLsyopwGkZ3CnA.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
-      "release": "2026-12-27"
-    },
-    {
-      "id": 64840,
-      "title": "Signal",
-      "rating": 8.1,
-      "votes": 219,
-      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-      "release": "2016-01-22"
-    },
-    {
       "id": 337372,
       "title": "Eshref Tek",
-      "rating": 8.947,
-      "votes": 57,
+      "rating": 8.966,
+      "votes": 58,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
       "release": "2026-12-15"
-    },
-    {
-      "id": 254630,
-      "title": "12 12 12",
-      "rating": 6.1,
-      "votes": 78,
-      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-      "release": "2026-11-12"
-    },
-    {
-      "id": 82596,
-      "title": "Emily in Paris",
-      "rating": 7.52,
-      "votes": 1643,
-      "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-      "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
-      "release": "2020-10-02"
     },
     {
       "id": 256726,
@@ -92,42 +62,72 @@
       "release": "2026-12-11"
     },
     {
+      "id": 341099,
+      "title": "Spirit Circle",
+      "rating": 6.7,
+      "votes": 3,
+      "overview": "Fuuta learns he's tied to a transfer student through past lives, and she vows to destroy his soul for its sin.",
+      "poster": "https://image.tmdb.org/t/p/w500/p6m72lwAFGxhIYLsyopwGkZ3CnA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
+      "release": "2026-12-27"
+    },
+    {
+      "id": 82596,
+      "title": "Emily in Paris",
+      "rating": 7.519,
+      "votes": 1645,
+      "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+      "release": "2020-10-02"
+    },
+    {
       "id": 296244,
       "title": "Frisco King",
-      "rating": 8.3,
-      "votes": 33,
+      "rating": 8.176,
+      "votes": 34,
       "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
       "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
       "release": "2026-12-18"
     },
     {
+      "id": 254630,
+      "title": "12 12 12",
+      "rating": 6.268,
+      "votes": 82,
+      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+      "release": "2026-11-12"
+    },
+    {
       "id": 124364,
       "title": "FROM",
-      "rating": 8.481,
-      "votes": 4581,
+      "rating": 8.482,
+      "votes": 4584,
       "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
       "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
       "release": "2022-02-20"
     },
     {
-      "id": 250307,
-      "title": "The Pitt",
-      "rating": 8.707,
-      "votes": 1145,
-      "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
-      "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
-      "release": "2025-01-09"
+      "id": 73223,
+      "title": "Black Clover",
+      "rating": 8.5,
+      "votes": 2365,
+      "overview": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
+      "poster": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+      "release": "2017-10-03"
     }
   ],
   "popular": [
     {
       "id": 337372,
       "title": "Eshref Tek",
-      "rating": 8.947,
-      "votes": 57,
+      "rating": 8.966,
+      "votes": 58,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
@@ -137,7 +137,7 @@
       "id": 224377,
       "title": "Harry Potter",
       "rating": 7.9,
-      "votes": 335,
+      "votes": 356,
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
@@ -146,8 +146,8 @@
     {
       "id": 65733,
       "title": "Doraemon",
-      "rating": 8.1,
-      "votes": 281,
+      "rating": 8.05,
+      "votes": 282,
       "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
       "poster": "https://image.tmdb.org/t/p/w500/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg",
@@ -176,8 +176,8 @@
     {
       "id": 2734,
       "title": "Law & Order: Special Victims Unit",
-      "rating": 7.96,
-      "votes": 4459,
+      "rating": 7.961,
+      "votes": 4460,
       "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
       "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
@@ -206,8 +206,8 @@
     {
       "id": 11890,
       "title": "Goede Tijden, Slechte Tijden",
-      "rating": 4.8,
-      "votes": 26,
+      "rating": 4.796,
+      "votes": 27,
       "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
       "poster": "https://image.tmdb.org/t/p/w500/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/zODSh29kHeo4CFzD2JWqlVmYU3K.jpg",
@@ -279,7 +279,7 @@
       "id": 1396,
       "title": "Breaking Bad",
       "rating": 8.963,
-      "votes": 19426,
+      "votes": 19429,
       "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
       "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
@@ -298,8 +298,8 @@
     {
       "id": 229544,
       "title": "Among Us",
-      "rating": 8.9,
-      "votes": 225,
+      "rating": 8.923,
+      "votes": 226,
       "overview": "Eccentric, monochromatic crewmates of a ship transporting junk across the galaxy must root out an Impostor in their midst before they fall victim to its villainous designs.",
       "poster": "https://image.tmdb.org/t/p/w500/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
@@ -370,8 +370,8 @@
     {
       "id": 11890,
       "title": "Goede Tijden, Slechte Tijden",
-      "rating": 4.8,
-      "votes": 26,
+      "rating": 4.796,
+      "votes": 27,
       "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
       "poster": "https://image.tmdb.org/t/p/w500/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/zODSh29kHeo4CFzD2JWqlVmYU3K.jpg",
