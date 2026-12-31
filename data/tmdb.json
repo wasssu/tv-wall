@@ -1,35 +1,25 @@
 {
-  "updated": "2026-12-30T19:02:55.934304+00:00",
+  "updated": "2026-12-31T05:04:21.154706+00:00",
   "trending": [
     {
       "id": 224377,
       "title": "Harry Potter",
       "rating": 7.9,
-      "votes": 389,
+      "votes": 405,
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
       "release": "2026-12-25"
     },
     {
-      "id": 337372,
-      "title": "Eshref Tek",
-      "rating": 8.983,
-      "votes": 59,
-      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
-      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
-      "release": "2026-12-15"
-    },
-    {
-      "id": 64840,
-      "title": "Signal",
-      "rating": 8.102,
-      "votes": 221,
-      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-      "release": "2016-01-22"
+      "id": 248830,
+      "title": "Stick",
+      "rating": 7.432,
+      "votes": 177,
+      "overview": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
+      "poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+      "release": "2025-06-03"
     },
     {
       "id": 259909,
@@ -42,64 +32,74 @@
       "release": "2025-07-13"
     },
     {
-      "id": 248830,
-      "title": "Stick",
-      "rating": 7.437,
-      "votes": 175,
-      "overview": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
-      "poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-      "release": "2025-06-03"
-    },
-    {
-      "id": 344317,
-      "title": "High Korea: Under the Influence",
-      "rating": 9.0,
-      "votes": 3,
-      "overview": "Drugs delivered on demand — and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries.",
-      "poster": "https://image.tmdb.org/t/p/w500/qdAaZ50hRAmOtxfAuusm6z1div3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/4d524wEgiA1uSOJCEinwf5XlVHi.jpg",
-      "release": "2026-12-29"
-    },
-    {
-      "id": 322407,
-      "title": "Park Hanhoo's Manager",
-      "rating": 0.0,
-      "votes": 0,
-      "overview": "Seven years ago, serial killer August committed a massacre at an orphanage, with Baek Chan-sol as the sole survivor. Determined to track down the killer, Chan-sol conceals his true intentions and poses as Park Han-hoo's manager, approaching the cold and unpredictable man. Han-hoo develops an unusual obsession with him, while Chan-sol begins to feel a strange sense of familiarity. As the investigation deepens, their lost memories and shared past from seven years ago gradually come to light. The involvement of Popular, a nationally renowned actor, further complicates their relationship. Can a dangerous relationship born of revenge turn into a love built on protecting each other?⠀",
-      "poster": "https://image.tmdb.org/t/p/w500/aAPAunoCicoooNQHoy5m9iwxi5U.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qzCpCDPIdwq095YtLhIyzovhE8h.jpg",
-      "release": "2026-12-30"
-    },
-    {
-      "id": 250307,
-      "title": "The Pitt",
-      "rating": 8.7,
-      "votes": 1146,
-      "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
-      "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
-      "release": "2025-01-09"
-    },
-    {
       "id": 124364,
       "title": "FROM",
-      "rating": 8.479,
-      "votes": 4591,
+      "rating": 8.478,
+      "votes": 4594,
       "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
       "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
       "release": "2022-02-20"
     },
     {
-      "id": 317311,
-      "title": "Everlasting Light",
+      "id": 64840,
+      "title": "Signal",
+      "rating": 8.1,
+      "votes": 222,
+      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "release": "2016-01-22"
+    },
+    {
+      "id": 306120,
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
       "rating": 0.0,
       "votes": 0,
-      "overview": "Trapped in a romance built on lies, a secret-keeping Beta assistant and a volatile Alpha celebrity fight family schemes to save their love.",
-      "poster": "https://image.tmdb.org/t/p/w500/87m2sGUmAvggguMpbqdVHuGeCMp.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/5W50rA9nzknbibbb5kfE1J9fL1d.jpg",
-      "release": "2026-12-30"
+      "overview": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.",
+      "poster": "https://image.tmdb.org/t/p/w500/jUBZ1q8ozhqc9YMP88nlvHLRMvh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
+      "release": "2027-01-07"
+    },
+    {
+      "id": 456,
+      "title": "The Simpsons",
+      "rating": 8.03,
+      "votes": 11298,
+      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "poster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+      "release": "1989-12-17"
+    },
+    {
+      "id": 250307,
+      "title": "The Pitt",
+      "rating": 8.71,
+      "votes": 1148,
+      "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
+      "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
+      "release": "2025-01-09"
+    },
+    {
+      "id": 73223,
+      "title": "Black Clover",
+      "rating": 8.538,
+      "votes": 2367,
+      "overview": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
+      "poster": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+      "release": "2017-10-03"
+    },
+    {
+      "id": 130853,
+      "title": "Bad Monkey",
+      "rating": 7.199,
+      "votes": 264,
+      "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+      "poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+      "release": "2024-08-13"
     },
     {
       "id": 296244,
@@ -112,14 +112,14 @@
       "release": "2026-12-18"
     },
     {
-      "id": 286160,
-      "title": "Whispers of Time",
-      "rating": 8.0,
-      "votes": 1,
-      "overview": "In 1978 China, a boy struck by a rusted sickle, leaving him mentally impaired, grows up to share a decades-long journey with a compassionate woman, defying hardships and inspiring others to rediscover life’s meaning.",
-      "poster": "https://image.tmdb.org/t/p/w500/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qMXxIXAcf82eBcyUC20JwbL4zeX.jpg",
-      "release": "2026-12-28"
+      "id": 337372,
+      "title": "Eshref Tek",
+      "rating": 8.983,
+      "votes": 59,
+      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+      "release": "2026-12-15"
     }
   ],
   "popular": [
@@ -134,16 +134,6 @@
       "release": "2026-12-15"
     },
     {
-      "id": 224377,
-      "title": "Harry Potter",
-      "rating": 7.926,
-      "votes": 383,
-      "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
-      "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-      "release": "2026-12-25"
-    },
-    {
       "id": 65733,
       "title": "Doraemon",
       "rating": 8.05,
@@ -154,6 +144,16 @@
       "release": "2005-04-22"
     },
     {
+      "id": 224377,
+      "title": "Harry Potter",
+      "rating": 7.9,
+      "votes": 399,
+      "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+      "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "release": "2026-12-25"
+    },
+    {
       "id": 57775,
       "title": "Chibi Maruko-chan",
       "rating": 7.724,
@@ -162,6 +162,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/bfn54AAMuh47IFqeoco0jgeVH1a.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vuajwjep1FxphPhMEWKv4bfrCnf.jpg",
       "release": "1990-01-07"
+    },
+    {
+      "id": 153485,
+      "title": "Sazae-san",
+      "rating": 7.0,
+      "votes": 7,
+      "overview": "The adventures of Sazae Fuguta and her family and friends in their Tokyo suburb.",
+      "poster": "https://image.tmdb.org/t/p/w500/ovOdOiGr0xHxB8rCwLSXAchCrta.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/tsCAhbrs3RIsHz5sdURsWxqTNAK.jpg",
+      "release": "1969-10-05"
     },
     {
       "id": 33238,
@@ -184,36 +194,6 @@
       "release": "1993-04-10"
     },
     {
-      "id": 94722,
-      "title": "Tagesschau",
-      "rating": 6.758,
-      "votes": 258,
-      "overview": "German daily news program, the oldest still existing program on German television.",
-      "poster": "https://image.tmdb.org/t/p/w500/7dFZJ2ZJJdcmkp05B9NWlqTJ5tq.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/jWXrQstj7p3Wl5MfYWY6IHqRpDb.jpg",
-      "release": "1952-12-26"
-    },
-    {
-      "id": 15844,
-      "title": "A Kindred Spirit",
-      "rating": 0.0,
-      "votes": 0,
-      "overview": "A Kindred Spirit was a television drama series that was broadcast on TVB Jade in Hong Kong from 15 May 1995 to 13 November 1999. It is one of the longest running drama shows in Hong Kong television history. Its exceptional longevity still amazes people in a city where scripted TV drama programs typically only last around 20 episodes. The total number of episodes is 1,128. Each episode airs a few days in each week.\n\nThe show centres on a family who operates a barbecue pork restaurant in Happy Valley, Hong Kong, and their life.",
-      "poster": "https://image.tmdb.org/t/p/w500/fpOAhBePSowxPsRUUT0ov9tMXwc.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/w6SFPNZJScvO47QjGyFlaUvriKX.jpg",
-      "release": "1995-05-15"
-    },
-    {
-      "id": 2734,
-      "title": "Law & Order: Special Victims Unit",
-      "rating": 7.961,
-      "votes": 4461,
-      "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-      "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-      "release": "1999-09-20"
-    },
-    {
       "id": 2661,
       "title": "Kamen Rider",
       "rating": 6.442,
@@ -224,14 +204,34 @@
       "release": "1971-04-03"
     },
     {
-      "id": 549,
-      "title": "Law & Order",
-      "rating": 7.282,
-      "votes": 756,
-      "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
-      "poster": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
-      "release": "1990-09-13"
+      "id": 91759,
+      "title": "Come Home Love: Lo and Behold",
+      "rating": 5.4,
+      "votes": 48,
+      "overview": "Hung Sue Gan starting from the bottom, established his own logistics company, which is now running smoothly. His only concern now are his three daughters. His eldest daughter has immigrated overseas. His second daughter Hung Yeuk Shui has reached the marriageable age, but has no hopes for marriage anytime soon. She is constantly bickering with her younger sister Hung Sum Yue, who is an honour student, over trivial matters, causing their father to not know whether to laugh or cry. Hung Sue Yan, Hung Sue Gan's brother, moves in with the family, temporarily ending his life as a nomadic photographer. He joins Hung Yeuk Shui's company and encounters Ko Pak Fei, the director of an online shop. The two appear to be former lovers, making for lots of laughter. Since Hung Sue Yan moved in, a series of strange events have occurred in the family. Upon investigation, the source is traced to Lung Ging Fung, a promising young man who is the son of department store mogul Lung Gam Wai.",
+      "poster": "https://image.tmdb.org/t/p/w500/lgD4j9gUGmMckZpWWRJjorWqGVT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/dyFTt1a9ZpFdKE96kPlE9fQvXOJ.jpg",
+      "release": "2017-02-20"
+    },
+    {
+      "id": 30623,
+      "title": "Crayon Shin-chan",
+      "rating": 7.7,
+      "votes": 123,
+      "overview": "Shin-chan, the boy next door, is a walking disaster, creating chaos wherever he goes. With the body of a child and the mind of an adult, Shinchan is wreaking more havoc than any child before. Shin-chan is carefree, optimistic and gets excited about everything. This 5 year-old likes to do things his way.",
+      "poster": "https://image.tmdb.org/t/p/w500/zg19Paur3lVVSh8J4LJVO1wgBIg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/2vEu810kBAgeyEvIYsCbNpPl4mf.jpg",
+      "release": "1992-04-13"
+    },
+    {
+      "id": 15844,
+      "title": "A Kindred Spirit",
+      "rating": 0.0,
+      "votes": 0,
+      "overview": "A Kindred Spirit was a television drama series that was broadcast on TVB Jade in Hong Kong from 15 May 1995 to 13 November 1999. It is one of the longest running drama shows in Hong Kong television history. Its exceptional longevity still amazes people in a city where scripted TV drama programs typically only last around 20 episodes. The total number of episodes is 1,128. Each episode airs a few days in each week.\n\nThe show centres on a family who operates a barbecue pork restaurant in Happy Valley, Hong Kong, and their life.",
+      "poster": "https://image.tmdb.org/t/p/w500/fpOAhBePSowxPsRUUT0ov9tMXwc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/w6SFPNZJScvO47QjGyFlaUvriKX.jpg",
+      "release": "1995-05-15"
     },
     {
       "id": 18495,
@@ -278,8 +278,8 @@
     {
       "id": 1396,
       "title": "Breaking Bad",
-      "rating": 9.0,
-      "votes": 19439,
+      "rating": 8.963,
+      "votes": 19444,
       "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
       "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
@@ -348,8 +348,8 @@
     {
       "id": 273240,
       "title": "Off Campus",
-      "rating": 8.816,
-      "votes": 953,
+      "rating": 8.815,
+      "votes": 954,
       "overview": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
       "poster": "https://image.tmdb.org/t/p/w500/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/cdD0InWMH4e6AxceQs93fQRYsfO.jpg",
